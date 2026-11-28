@@ -35,11 +35,11 @@ Lee antes: el **plan de batalla** de su lista en `listas/` (parte de ahí y adá
 - **Si sale mal:** 1 plan B (p. ej. "si pierdes el centro en ronda 2, cambia a…").
 
 ## 5. Chuleta
-Escríbela en `diario/partidas/AAAA-MM-DD-<rival>-plan.md` (fecha absoluta) en **una página**:
+Escríbela en `diario/partidas/AAAA-MM-DD-<faccion-rival>-plan.md` (fecha absoluta) en **una página**:
 - Disposición elegida y por qué; primaria de cada uno en 3 líneas, con **cuándo** se puntúa.
 - Secundarias: Fijas (cuáles) o Tácticas (cuáles descartar).
 - Mesa/despliegue: casa, centrales, coberturas clave.
-- Roles de unidades, 3-4 estratagemas (nombre · PM · fase · cuándo), doctrina por ronda.
+- Roles de unidades, 3-4 estratagemas (nombre · PM · fase · cuándo), y la regla de ejército de cada ronda si su facción tiene (p. ej. doctrinas).
 - Amenazas rivales con su alcance.
 - Los 2 puntos del **foco actual** de `progreso.md` como recordatorio ("este turno: ¿qué me da puntos?").
 

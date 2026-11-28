@@ -1,6 +1,6 @@
 # Misiones secundarias — Chapter Approved 2026-27: Mission Deck (11ª edición)
 
-**Qué es:** cómo funcionan las secundarias en una partida de 11ª, las 18 cartas del mazo 2026-27 resumidas, los 6 giros (*Twists*) y consejos para un novato de Ultramarines.
+**Qué es:** cómo funcionan las secundarias en una partida de 11ª, las 18 cartas del mazo 2026-27 resumidas, los 6 giros (*Twists*) y consejos para un novato.
 
 **Fecha:** 2026-11-25
 

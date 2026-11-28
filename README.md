@@ -24,10 +24,13 @@ Está en español y pensado para jugadores que empiezan (10-20 partidas) y quier
 
 ## Cómo empezar
 
-1. Crea tu copia. Pulsa **Use this template** arriba en GitHub para tener tu propio repositorio (puede ser privado), o descárgalo:
+1. Crea tu copia. Pulsa **Use this template → Create a new repository** arriba en GitHub y elige **Private**: tu perfil, tu diario y tus listas (con nombres de tus amigos) acabarán en ese repositorio. Si no usas GitHub, descárgalo como zip (**Code → Download ZIP**) o clónalo:
    ```bash
    git clone https://github.com/juanorro/entrenador-40k.git
+   cd entrenador-40k
+   git remote rename origin upstream
    ```
+   (El último comando evita que intentes subir tus datos a este repositorio y deja `upstream` listo para las actualizaciones.)
 2. Abre la carpeta en Claude Code: en la app, elige la carpeta al crear la sesión; en la terminal, `cd entrenador-40k` y `claude`.
 3. Escribe algo como: **«Hola, soy nuevo, ayúdame a rellenar mi perfil»**. El entrenador te preguntará qué ejército juegas, cuánta experiencia tienes, con quién juegas y qué miniaturas tienes.
 4. Pégale tu lista (exportada desde la app oficial) y escribe `/revisar-lista`.
@@ -61,7 +64,7 @@ Está en español y pensado para jugadores que empiezan (10-20 partidas) y quier
 
 ## Actualizaciones
 
-Este repositorio se va mejorando con lo que se aprende entrenando. Si hiciste tu copia con **Use this template**, puedes traerte las mejoras de `conocimiento/` y `.claude/skills/` cuando quieras; tus ficheros personales (`perfil.md`, `progreso.md`, `diario/`, `listas/`) no se tocan.
+Este repositorio se va mejorando con lo que se aprende entrenando. Para traerte las mejoras, pídeselo al entrenador: **«actualízate»**. Sabe qué ficheros son suyos (guías, comandos) y cuáles son tuyos (`perfil.md`, `progreso.md`, `diario/`, `listas/`, reglas aprendidas, fichas de rivales), y solo actualiza los suyos.
 
 Las reglas cambian con cada dataslate y FAQ. Los ficheros de `conocimiento/` tienen fecha y marcan lo que está **SIN VERIFICAR**: si encuentras un error, abre un *issue* o un *pull request*.
 

@@ -23,8 +23,8 @@ Técnicas de mesa con las cifras de **11ª** (de `reglas-basicas-11ed.md`, Wahap
 - **Mide antes de decidir**, desde el borde de peana más cercano y hasta el destino. Si dudas, mide la ida y la vuelta.
 - **Acaba fuera de visión** de lo que más te pega. Con escenografía, recuerda que «Oculto» solo funciona si la unidad no ha disparado este turno ni el anterior.
 - **Pon en el objetivo solo lo justo:** basta con estar a 3" del marcador. Coloca 1-2 modelos dentro y el resto a cubierto, en coherencia.
-- **Avanzar cuesta:** normalmente no puedes disparar (salvo armas Assault) ni cargar (salvo con la doctrina de Asalto). Avanza solo si llegar vale más.
-- **Retroceder cuesta más:** en todo el turno no puedes disparar, cargar ni empezar acciones, salvo con la doctrina Táctica. Antes de dejar una unidad trabada, decide si la vas a sacar.
+- **Avanzar cuesta:** normalmente no puedes disparar (salvo armas Assault) ni cargar (salvo reglas que lo permitan, p. ej. la doctrina de Asalto de los Marines). Avanza solo si llegar vale más.
+- **Retroceder cuesta más:** en todo el turno no puedes disparar, cargar ni empezar acciones, salvo reglas que lo permitan (p. ej. la doctrina Táctica de los Marines). Antes de dejar una unidad trabada, decide si la vas a sacar.
 - **La zona de amenaza ahora es de 2".** Mantén tus unidades a más de 2" del enemigo si no quieres que puedan cargarte, y a más de 2" de las tuyas si no quieres que una carga rival trabe a dos a la vez.
 
 ## 2. Pantallas y negar aterrizajes
@@ -66,8 +66,8 @@ Técnicas de mesa con las cifras de **11ª** (de `reglas-basicas-11ed.md`, Wahap
 
 ## 8. Objetivos y acciones
 - Cuenta el **CO total** sobre el objetivo, el tuyo y el suyo, antes de mover. Las unidades en *battle-shock* suelen tener CO 0.
-- **Asegurar** (Raise the Banner de los Guardianes, estandarte de Macragge): el objetivo sigue siendo tuyo aunque te vayas, hasta que el rival lo reclame. Así puedes ocupar con una unidad, asegurar y seguir moviéndote.
-- Acciones: comprueba qué te impide hacer cada una. Los Exploradores (Flexible Asset) pueden avanzar y aun así empezar una acción.
+- **Asegurar** (habilidades de algunas unidades; en Ultramarines, p. ej., Raise the Banner de los Guardianes de Ultramar): el objetivo sigue siendo tuyo aunque te vayas, hasta que el rival lo reclame. Así puedes ocupar con una unidad, asegurar y seguir moviéndote.
+- Acciones: comprueba qué te impide hacer cada una. Algunas unidades tienen reglas que les dejan avanzar y aun así empezar una acción (p. ej. los Exploradores de los Marines): mira las fichas de las tuyas.
 
 ---
 

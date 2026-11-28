@@ -51,13 +51,13 @@ Ninguna de las mejoras de Gravis puede ir en tus personajes (piden modelo GRAVIS
 
 ### Diagnóstico
 1. **Haces muchísimo daño** (percentiles 81-95) y **aguantas en la media** (heridas 67 %, CO 48 %). Para «Ocupar y mantener» está al revés de lo ideal.
-2. **No llevas ni una unidad de Línea (Battleline).** En tu colección las de Línea tienen CO 2: Intercesores, Intercesores Pesados e Intercesores de Asalto.
-3. **Personajes:** el jugador ya juega Calgar con la Victrix y Titus con los Bladeguard + Guardianes (aclarado el 2026-11-25). En el texto exportado de la app solo aparece la unidad adjunta Guardianes + Bladeguard; Calgar y Titus salen como personajes sueltos. Conviene que la lista exportada lo refleje, sobre todo en torneo.
+2. **No llevas ni una unidad de Línea (Battleline).** En la colección de este jugador las de Línea tienen CO 2: Intercesores, Intercesores Pesados e Intercesores de Asalto.
+3. **Personajes:** el jugador ya juega Calgar con la Victrix y Titus con los Bladeguard + Guardianes (lo aclaró él). En el texto exportado de la app solo aparece la unidad adjunta Guardianes + Bladeguard; Calgar y Titus salen como personajes sueltos. Conviene que la lista exportada lo refleje, sobre todo en torneo.
 4. **Tres destacamentos son 9 estratagemas y 3 reglas.** Es mucho para empezar: usa una chuleta corta.
 
 ### Cambios propuestos (por prioridad)
 1. **Exportación de la app:** marcar en la app a Calgar como líder de la Victrix y a Titus como líder de los Bladeguard, para que salgan como unidades adjuntas.
-2. **Variante B (1995 pts, todo de tu colección):** quitar Inceptors (130) y una escuadra de Intercesores de Asalto con retrorreactores (95); poner Intercesores Pesados ×5 (115, Línea, GRAVIS, T6, 3 heridas, CO 2), Intercesores ×5 (85, Línea, CO 2) y «Espíritu máquina formidable» en el Repulsor (+25: invulnerable 5+ y recupera 1 herida en tu fase de Mando).
+2. **Variante B (1995 pts, todo de la colección del jugador):** quitar Inceptors (130) y una escuadra de Intercesores de Asalto con retrorreactores (95); poner Intercesores Pesados ×5 (115, Línea, GRAVIS, T6, 3 heridas, CO 2), Intercesores ×5 (85, Línea, CO 2) y «Espíritu máquina formidable» en el Repulsor (+25: invulnerable 5+ y recupera 1 herida en tu fase de Mando).
    - Furriel `compare_lists`: CO **62 → 74**, heridas 166 → 172 y el daño se mantiene. Ojo: Furriel no puntuaba el daño de los Inceptors, así que en realidad pierdes algo de daño contra infantería.
 3. **Chuleta de 4 estratagemas** (todas cuestan 1 PM):
    - Armadura de desprecio (Hermandad de asalto): en el turno rival, empeora en 1 el FP de quien te ataca.

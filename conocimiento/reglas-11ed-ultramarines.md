@@ -18,7 +18,7 @@ Resumen hecho por el entrenador el 2026-11-25 a partir de Wahapedia 11ª, Warham
   - Los Capitanes pueden activar una doctrina para su unidad; Guilliman tiene las tres activas siempre.
 - **Transhuman Strategist:** +1 PM al inicio de cada ronda si tu señor de la guerra la tiene (Calgar y Titus la tienen).
 
-## Destacamentos de la lista actual
+## Destacamentos de la lista de ejemplo (`listas/ejemplos/`)
 - **Fuerza rompelíneas Gravis** (1 DP, Ocupar y mantener): si una unidad GRAVIS hizo movimiento normal, sus armas a distancia pierden [Heavy] y tienen +1 para impactar. Estratagemas: Fuerza aniquiladora (Lethal Hits), Impacto blindado (heridas mortales tras cargar), Empuje de purgación (moverse 5" tras disparar, acabando en un objetivo).
 - **Hermandad de asalto** (1 DP, Ocupar y mantener): Doctrina de Asalto una vez más por partida. Asalto furioso (Upgrade 10): Sustained Hits 1 en combate contra lo que no sea monstruo o vehículo. Estratagemas: Armadura de desprecio (-1 FP a quien te ataca), Deber en la muerte (los modelos muertos pueden combatir con 4+), Poderío genoforjado ([Lance] en combate).
 - **Punta de lanza Tormenta de Hierro** (1 DP, Purgar al enemigo): los VEHICLE que no sean WALKER repiten 1 impactar y 1 herir a distancia. Espíritu máquina formidable (Upgrade 25): invulnerable 5+ y recupera 1 herida. Estratagemas: Doctrina del cazacabezas (Lethal Hits contra monstruos y vehículos), Cerámita en capas (No hay dolor 5+ contra mortales), Poderío del espíritu máquina (ignora modificadores).

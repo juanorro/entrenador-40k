@@ -8,7 +8,7 @@ description: Analiza una partida de Warhammer 40k ya jugada - entrevista ronda a
 Es la herramienta más importante del entrenador: aquí es donde el jugador mejora.
 
 ## 1. Contexto
-- Lee `progreso.md` (foco actual, lecciones que se repiten) y las 3 últimas entradas de `diario/partidas/`.
+- Lee `progreso.md` (foco actual, lecciones que se repiten) y las 3 últimas entradas de `diario/partidas/` (las partidas, no los `*-plan.md`).
 - Si existe `diario/partidas/*-plan.md` de esta partida, léelo: compara plan con lo que pasó.
 - Si juega con el modo partida de Furriel, `my_games` da lista, rival, dispositions, despliegue y marcador.
 - Si tiene la hoja de resultados de la app oficial (pestaña Batallas), pídele una captura: da los PV de primaria por ronda, cada secundaria cumplida y los PM que quedaban, de los dos jugadores. Con eso ves en qué ronda se ganó o perdió la partida antes de preguntar nada. Cuidado: si la partida se cortó por tiempo, las rondas no jugadas salen a 0.
