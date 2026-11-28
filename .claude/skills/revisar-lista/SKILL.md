@@ -1,0 +1,65 @@
+---
+name: revisar-lista
+description: Revisa una lista de ejército de Warhammer 40k con Furriel (legalidad, puntos, qué puede dañar y aguantar) y la explica en lenguaje de novato con mejoras concretas. Úsalo cuando el jugador pegue una lista, pregunte si su lista es buena o quiera montar una.
+---
+
+# Revisar lista
+
+## 1. Obtener la lista
+Texto pegado, fichero de `listas/` o lista de Furriel (`my_lists` → `get_my_list`). Si quiere montar una desde cero, pregunta qué miniaturas tiene (`my_collection` o `perfil.md`) y el tamaño de partida; **solo propón unidades que tenga o diga que va a comprar**.
+
+## 1b. Formato para Furriel (aprendido 2026-11-25)
+La app de GW en español exporta nombres que Furriel **no reconoce** (p. ej. "Dreadnought Redentor"). Antes de validar:
+- Traduce cada unidad a su nombre inglés (`search_units` con el nombre español la encuentra: "Guardianes de Ultramar" → Wardens of Ultramar; "Precursores" no existe en Furriel, en la app son Inceptor Squad).
+- Cabecera: solo la facción más concreta (p. ej. `Ultramarines`, no `Space Marines` + `Ultramarines`: si van las dos, Furriel toma la general y no reconoce a los personajes de la subfacción), **un destacamento por línea** y `Strike Force (2000 Points)`. Pasa también `faction: "<facción>"`.
+- Mejoras con `• Enhancements: <nombre inglés>`.
+- **Incluye las armas que cuestan puntos** (p. ej. en Marines: Banner of Macragge +15 en la Victrix, Macro Plasma Incinerator en el Redentor). Si las quitas, el total sale más bajo.
+- **Traduce por la ficha, no por el parecido del nombre.** Comprueba con `get_unit` que el armamento y el número de miniaturas encajan (tamaños de escuadra válidos) antes de dar la traducción por buena.
+- **Si el total no coincide con el de la app, el error es tuyo**: revisa la traducción y compáralo con el MFM oficial (https://mfm.warhammer-community.com/en, sección de su facción).
+
+Traducciones verificadas (app de GW en español → Furriel). **Añade aquí las de la facción del jugador** según las vayas comprobando; estas son de Marines Espaciales:
+
+| App GW (es) | Furriel (en) |
+|---|---|
+| Escuadra de Veteranos de Ferreaguardia | Bladeguard Veteran Squad (no Sternguard) |
+| Escuadra de Precursores | Inceptor Squad |
+| Guardianes de Ultramar | Wardens of Ultramar |
+| Dreadnought Redentor | Redemptor Dreadnought |
+| Escuadra de Exploradores | Scout Squad |
+| Intercesores de Asalto con propulsores de salto | Assault Intercessors with Jump Packs |
+| Estandarte de Macragge | Banner of Macragge |
+| Asalto furioso | Furious Assault |
+- Furriel no lee la Force Disposition del texto y da el error MISSING_FORCE_DISPOSITION aunque la lista esté bien: ignóralo.
+- Si ya existe en `listas/` una versión en inglés, úsala.
+
+## 2. Comprobaciones con Furriel
+1. `validate_list`: puntos, Detachment Points, mejoras, señor de la guerra, líderes, transportes, máximos. Explica cada problema en palabras sencillas.
+2. `analyse_list`: daño esperado por tipo de objetivo, heridas totales, Control de Objetivo y percentiles frente a listas de torneo. Traduce: "matas infantería ligera mejor que el 70 % de listas de torneo, pero contra tanques estás en el 15 %: te falta antitanque".
+3. Si tiene colección registrada, `collection_gaps` para ver qué le falta.
+4. Para comparar dos versiones, `compare_lists`.
+Cita las fuentes (Munitorum Field Manual, BSData).
+
+## 3. Explicación
+- Rol de cada unidad (ancla / martillo / pantalla / mensajero, `conocimiento/fundamentos.md` §2) y huecos: ¿quién aguanta objetivos? ¿quién mata blindados? ¿quién hace acciones baratas?
+- Encaje con el destacamento (`get_detachment`) y su Force Disposition: qué misión primaria le va a tocar y si la lista sabe jugarla.
+- **Máx. 3 cambios** propuestos, por prioridad, con puntos exactos de Furriel. Para un novato, prefiere listas **sencillas y redundantes** a combos frágiles.
+- Recuérdale: mejor jugar la misma lista varias partidas que cambiarla cada vez (fundamentos §10).
+
+## 3b. Plan de batalla (obligatorio)
+Toda revisión de lista termina con su **plan de batalla** dentro de la ficha de `listas/`. El de `listas/ejemplos/ultramarines-gravis-asalto-ironstorm-2000.md` sirve de modelo. Usa `conocimiento/macro.md`, `micro.md`, `unidades-ultramarines.md` (habilidades reales, no de memoria), `reglas-basicas-11ed.md` y `misiones/`. Secciones:
+1. La idea en una frase (cómo gana esta lista).
+2. Papel de cada unidad y su micro (habilidades que cambian cómo se juega).
+3. Recursos: PM por ronda y presupuesto, 4 estratagemas de destacamento + las de reglamento útiles (Rapid Ingress, Heroic Intervention, Overwatch, Smokescreen, Explosives), doctrinas por ronda, checklist antes de desplegar.
+4. El mapa y la cuenta de PV: qué unidad va a casa, a tu expansión, al centro, a su expansión y a su casa, y cuántos PV por ronda salen.
+5. Lado fuerte y lado débil: cómo se elige con esta lista y qué va en cada uno.
+6. Expansión y giro, ronda a ronda (tabla por lado fuerte / centro / lado débil y reservas / qué tiene que estar vivo).
+7. Interceptar su giro.
+8. Reservas y Rapid Ingress: qué va en reserva, cuándo entra, cuándo sí y cuándo no Rapid Ingress.
+9. Primero o segundo.
+10. Ajustes por primaria y por despliegue (lado fuerte en cada mapa).
+11. Errores a evitar con esta lista.
+Todo el macro sale de `conocimiento/macro.md` (fuentes en `macro-fuentes.md`): nada de principios genéricos inventados.
+Marca ⚠️ lo que dependa de una regla sin verificar. Si la ficha de una unidad no está en `conocimiento/unidades-<faccion>.md` (créalo si no existe), búscala en Wahapedia 11ª y añádela allí antes de escribir el plan.
+
+## 4. Guardar
+Si la acepta, guárdala en `listas/<nombre>-<puntos>.md` según `listas/README.md`. Ofrece guardarla también en Furriel con `create_list` (**enséñale el texto antes de guardar**).
