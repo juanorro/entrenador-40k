@@ -175,6 +175,15 @@ Ejemplo: https://wahapedia.ru/wh40k11ed/img/maps/layouts/37_Take_and_Hold_vs_Pur
 ### Ejemplo descrito: Take and Hold vs Purge the Foe, Layout A
 (Imagen de Wahapedia enlazada arriba.) Despliegue **Sweeping Engagement**. Cada casa está sobre una ruina grande (7" × 11,5") con piezas densas verdes. Las dos expansiones están en sendas ruinas grandes de Tierra de Nadie y hay **dos objetivos centrales**, en las dos zonas poligonales del medio. Barricadas ligeras amarillas largas cortan las líneas de visión cerca de las zonas de despliegue, y hay piezas pequeñas sueltas por el centro. Los iconos de ojo marcan qué piezas pegadas cuentan como una sola zona.
 
+### Ejemplo descrito: Take and Hold vs Priority Assets, Layout A
+Imagen: https://wahapedia.ru/wh40k11ed/img/maps/layouts/34_Take_and_Hold_vs_Priority_Assets_Layout_A.png (comprobada el 2026-12-01; confirma la fila de la tabla: **Crisol de batalla**). Distancias medidas a ojo en la imagen: mídelas en mesa.
+- **6 objetivos:** cada bando tiene en su territorio una casa, una expansión y **un central**. Los dos centrales están a unos 11" el uno del otro, cerca del centro de la mesa.
+- **Casa** en la parte profunda del triángulo propio, sobre una ruina grande con piezas densas.
+- **Expansión** junto a la punta del triángulo propio, a ~7" de la zona propia y a ~18" de la parte profunda del rival. Al revés también: la expansión del rival queda a ~18" de tu parte profunda, donde está tu casa.
+- **Central propio** a ~7" de la zona propia y a ~18" de la del rival.
+- **Qué implica:** con casa + expansión + central propio, los dos llegáis a 3 objetivos en la ronda 1 sin pelear. La partida se decide en el **4.º objetivo**: el central del rival o su expansión, que cubres disparando desde tu casa.
+- **Escenografía:** barricadas largas (densas y ligeras) delante de cada zona y una estructura densa grande a media mesa en cada flanco. Todos los objetivos están sobre ruinas con piezas densas.
+
 ### Qué caracteriza a cada mesa
 - **SIN VERIFICAR mesa a mesa.** No he analizado las 45 (densidad, pasillos de disparo, número de centrales). Sí es común a todas: las 16 zonas de arriba, mezcla de densa y ligera, y los objetivos sobre zonas de escenografía.
 - Orientativo *(opinión del entrenador)*: **Dawn of War** y **Search and Destroy** acercan los ejércitos (bueno para tu combate cuerpo a cuerpo); **Hammer and Anvil** es el más largo (favorece al que dispara); en **Tipping Point** y **Sweeping Engagement**, la parte profunda de tu zona protege y la estrecha te deja más adelantado.
