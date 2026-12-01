@@ -21,7 +21,7 @@ Todo lo que hace esta lista, ordenado por el momento en que se usa. Fuentes: fic
 - **Strategium Command** (Guardianes, cuando habéis desplegado los dos): redespliega hasta **3 unidades** o mándalas a reserva estratégica.
 
 ## INICIO DE CADA RONDA
-- **Transhuman Strategist** (Calgar es señor de la guerra): **+1 PM**. Con el de tu Mando, empiezas tu turno con **2 PM nuevos**; el tercero llega en su Mando.
+- **Estratega transhumano** (*Transhuman Strategist*, Calgar es señor de la guerra): **+1 PM**. Con el de tu Mando, empiezas tu turno con **2 PM nuevos**; el tercero llega en su Mando.
 
 ## PASIVAS (siempre activas, no las olvides)
 | Unidad | Qué tiene |
@@ -41,7 +41,10 @@ Todo lo que hace esta lista, ordenado por el momento en que se usa. Fuentes: fic
 ## TU TURNO
 
 ### 1. Fase de Mando
-1. **+1 PM para ti.** Él también gana 1 ahora: en cada fase de Mando, sea de quien sea, ganáis 1 PM los dos. Así él tiene PM para reaccionar en tu turno.
+1. **PM:**
+   - **+1 PM de Estratega transhumano** (*Transhuman Strategist*, Calgar señor de la guerra). Se gana al **inicio de la ronda**, antes del primer turno: si empieza él, ya lo tienes en su turno.
+   - **+1 PM de la fase de Mando.** Él también gana 1 ahora: en cada fase de Mando, sea de quien sea, ganáis 1 PM los dos.
+   - **Total: 2 PM nuevos para tu turno** (más lo que te sobrara).
 2. **Doctrina de combate:** elígela ahora; dura hasta tu siguiente Mando. Cada una, una vez por partida, salvo **Asalto, que puedes usar dos veces** (Hermandad de asalto).
    - **Asalto:** puedes cargar después de avanzar.
    - **Devastador:** tus armas a distancia ganan [Assault] (disparar tras avanzar).
