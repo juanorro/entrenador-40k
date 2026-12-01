@@ -21,7 +21,7 @@ Todo lo que hace esta lista, ordenado por el momento en que se usa. Fuentes: fic
 - **Strategium Command** (Guardianes, cuando habéis desplegado los dos): redespliega hasta **3 unidades** o mándalas a reserva estratégica.
 
 ## INICIO DE CADA RONDA
-- **Transhuman Strategist** (Calgar es señor de la guerra): **+1 PM**.
+- **Transhuman Strategist** (Calgar es señor de la guerra): **+1 PM**. Con el de tu Mando, empiezas tu turno con **2 PM nuevos**; el tercero llega en su Mando.
 
 ## PASIVAS (siempre activas, no las olvides)
 | Unidad | Qué tiene |
@@ -103,7 +103,7 @@ Todo lo que hace esta lista, ordenado por el momento en que se usa. Fuentes: fic
 ## SU TURNO
 
 ### Su Mando
-- **+1 PM para ti también.**
+- **+1 PM para ti también.** Es tu PM del turno rival: guárdalo para Armadura de desprecio, Heroic Intervention o Rapid Ingress.
 
 ### Su Movimiento (al final)
 | Estratagema | PM | Uso |
@@ -130,7 +130,16 @@ Todo lo que hace esta lista, ordenado por el momento en que se usa. Fuentes: fic
 ---
 
 ## PM: CUÁNTO TIENES Y EN QUÉ GASTARLOS
-- **~3 PM por ronda:** 1 en tu Mando, 1 en el suyo y 1 de Calgar.
+- **3 PM por ronda, en tres momentos:**
+
+| Cuándo | PM | De dónde |
+|---|---|---|
+| Inicio de cada ronda | +1 | Transhuman Strategist (Calgar, señor de la guerra) |
+| Tu fase de Mando | +1 | Reglamento (los dos jugadores) |
+| Su fase de Mando | +1 | Reglamento (también lo ganas tú) |
+
+- **Al empezar tu turno tienes 2 nuevos** (el de Calgar y el de tu Mando). **El de su Mando es para su turno:** Armadura de desprecio, Heroic Intervention, Rapid Ingress. **No vacíes los PM en tu turno.**
+- ⚠️ Torneo: puede haber un tope de PM extra por ronda; pregunta si el de Calgar cuenta.
 - **Prioridad:**
   1. **Armadura de desprecio** en su turno, sobre la unidad que sostiene un objetivo.
   2. **Heroic Intervention** o **Rapid Ingress** para recuperar un objetivo.
