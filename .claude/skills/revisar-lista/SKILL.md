@@ -65,3 +65,6 @@ Marca ⚠️ lo que dependa de una regla sin verificar. Si la ficha de una unida
 
 ## 4. Guardar
 Si la acepta, guárdala en `listas/<nombre>-<puntos>.md` según `listas/README.md`. Ofrece guardarla también en Furriel con `create_list` (**enséñale el texto antes de guardar**).
+
+## 5. Chuleta por fases
+Ofrece una **chuleta por fases** de la lista en `listas/chuleta-fases-<faccion>.md` (modelo: `listas/ejemplos/chuleta-fases-ultramarines.md`): antes de la partida, inicio de ronda, pasivas por unidad, y cada fase de su turno y del rival con las habilidades y estratagemas (nombre, PM, cuándo, qué hace en una línea), prioridad de PM y tabla de armas. Solo con datos de Furriel y de `conocimiento/`; lo que falte, con «?» o ⚠️, nunca de memoria.
