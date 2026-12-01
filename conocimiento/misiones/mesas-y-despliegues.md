@@ -54,7 +54,7 @@ Fuente: leyenda de la carta de despliegue (Wahapedia, "Deployment Card Key") y E
 - **Borde del Atacante / Defensor:** el lado de mesa de cada uno (barra roja o azul fuera del mapa).
 - **Objetivos** (los iconos marcan tipo, número y posición):
   - **Objetivo de casa (Home):** icono de **castillo**. Hay uno por jugador, **dentro de su zona de despliegue** (conclusión mía de los mapas: la leyenda solo da el icono). Muchas primarias y secundarias lo excluyen ("sin contar tu casa").
-  - **Objetivo central (Central):** **calavera en un círculo**, en el **centro** de la mesa. Puede haber dos (ver apartado 4).
+  - **Objetivo central (Central):** **calavera en un círculo**, en el **centro** de la mesa. En algunos layouts el central es **grande y está partido en dos piezas**, y el mapa dibuja dos calaveras: sigue siendo un solo objetivo (5 en total).
   - **Objetivo de expansión (Expansion):** **calavera en un rombo**. Hay dos por mapa, en Tierra de Nadie hacia los flancos, **uno en cada territorio** (conclusión mía de los mapas).
 - Las mesas además marcan, con un **ojo**, si dos piezas de escenografía pegadas son **zonas separadas** (ojo tachado) o **una sola zona** (ojo abierto). Esto importa para ver a través de ellas.
 - Las **letras** de cada pieza (AB, CD, EF, GH…) son las piezas de la caja *Battlefields: Armageddon*.
@@ -173,16 +173,16 @@ Imágenes en Wahapedia (mismo patrón para las 45):
 Ejemplo: https://wahapedia.ru/wh40k11ed/img/maps/layouts/37_Take_and_Hold_vs_Purge_the_Foe_Layout_A.png
 
 ### Ejemplo descrito: Take and Hold vs Purge the Foe, Layout A
-(Imagen de Wahapedia enlazada arriba.) Despliegue **Sweeping Engagement**. Cada casa está sobre una ruina grande (7" × 11,5") con piezas densas verdes. Las dos expansiones están en sendas ruinas grandes de Tierra de Nadie y hay **dos objetivos centrales**, en las dos zonas poligonales del medio. Barricadas ligeras amarillas largas cortan las líneas de visión cerca de las zonas de despliegue, y hay piezas pequeñas sueltas por el centro. Los iconos de ojo marcan qué piezas pegadas cuentan como una sola zona.
+(Imagen de Wahapedia enlazada arriba.) Despliegue **Sweeping Engagement**. Cada casa está sobre una ruina grande (7" × 11,5") con piezas densas verdes. Las dos expansiones están en sendas ruinas grandes de Tierra de Nadie y el **central está partido en dos piezas**, en las dos zonas poligonales del medio (un solo objetivo). Barricadas ligeras amarillas largas cortan las líneas de visión cerca de las zonas de despliegue, y hay piezas pequeñas sueltas por el centro. Los iconos de ojo marcan qué piezas pegadas cuentan como una sola zona.
 
 ### Ejemplo descrito: Take and Hold vs Priority Assets, Layout A
 Imagen: https://wahapedia.ru/wh40k11ed/img/maps/layouts/34_Take_and_Hold_vs_Priority_Assets_Layout_A.png (comprobada el 2026-12-01; confirma la fila de la tabla: **Crisol de batalla**). Distancias medidas a ojo en la imagen: mídelas en mesa.
-- **6 objetivos, uno más que la carta:** la carta de Crisol de batalla tiene 5 (un central en el centro exacto); este layout lo sustituye por **dos centrales**, uno en cada territorio. Cada bando tiene así una casa, una expansión y **un central**. Comprueba en la app qué versión usáis. Los dos centrales están a unos 11" el uno del otro, cerca del centro de la mesa.
+- **5 objetivos, como la carta**, pero el **central es grande y está partido en dos piezas**: por eso el mapa dibuja dos calaveras en círculo, una en cada territorio, a ~11" la una de la otra (confirmado por un jugador el 2026-12-01). **Cómo se controla un central partido** (cada pieza o la suma): SIN VERIFICAR.
 - **Casa** en la parte profunda del triángulo propio, sobre una ruina grande con piezas densas.
 - **Expansión** junto a la punta del triángulo propio, a ~7" de la zona propia y a ~18" de la parte profunda del rival. Al revés también: la expansión del rival queda a ~18" de tu parte profunda, donde está tu casa.
-- **Central propio** a ~7" de la zona propia y a ~18" de la del rival.
-- **Qué implica:** con casa + expansión + central propio, los dos llegáis a 3 objetivos en la ronda 1 sin pelear. La partida se decide en el **4.º objetivo**: el central del rival o su expansión, que cubres disparando desde tu casa.
-- **Escenografía:** barricadas largas (densas y ligeras) delante de cada zona y una estructura densa grande a media mesa en cada flanco. Todos los objetivos están sobre ruinas con piezas densas.
+- **Cada pieza del central** está a ~7" de una zona y a ~18" de la otra.
+- **Qué implica:** casa + expansión son fáciles para los dos; **el central decide quién tiene más**. Si no lo ganas, la otra vía es la expansión del rival, que cubres disparando desde tu casa.
+- **Escenografía:** barricadas largas (densas y ligeras) delante de cada zona y una estructura densa grande a media mesa en cada flanco. Todos los objetivos (y las dos piezas del central) están sobre ruinas con piezas densas.
 
 ### Qué caracteriza a cada mesa
 - **SIN VERIFICAR mesa a mesa.** No he analizado las 45 (densidad, pasillos de disparo, número de centrales). Sí es común a todas: las 16 zonas de arriba, mezcla de densa y ligera, y los objetivos sobre zonas de escenografía.
