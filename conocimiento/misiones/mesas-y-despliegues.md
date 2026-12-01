@@ -177,7 +177,7 @@ Ejemplo: https://wahapedia.ru/wh40k11ed/img/maps/layouts/37_Take_and_Hold_vs_Pur
 
 ### Ejemplo descrito: Take and Hold vs Priority Assets, Layout A
 Imagen: https://wahapedia.ru/wh40k11ed/img/maps/layouts/34_Take_and_Hold_vs_Priority_Assets_Layout_A.png (comprobada el 2026-12-01; confirma la fila de la tabla: **Crisol de batalla**). Distancias medidas a ojo en la imagen: mídelas en mesa.
-- **6 objetivos:** cada bando tiene en su territorio una casa, una expansión y **un central**. Los dos centrales están a unos 11" el uno del otro, cerca del centro de la mesa.
+- **6 objetivos, uno más que la carta:** la carta de Crisol de batalla tiene 5 (un central en el centro exacto); este layout lo sustituye por **dos centrales**, uno en cada territorio. Cada bando tiene así una casa, una expansión y **un central**. Comprueba en la app qué versión usáis. Los dos centrales están a unos 11" el uno del otro, cerca del centro de la mesa.
 - **Casa** en la parte profunda del triángulo propio, sobre una ruina grande con piezas densas.
 - **Expansión** junto a la punta del triángulo propio, a ~7" de la zona propia y a ~18" de la parte profunda del rival. Al revés también: la expansión del rival queda a ~18" de tu parte profunda, donde está tu casa.
 - **Central propio** a ~7" de la zona propia y a ~18" de la del rival.
