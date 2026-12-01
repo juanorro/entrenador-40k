@@ -41,7 +41,7 @@ Todo lo que hace esta lista, ordenado por el momento en que se usa. Fuentes: fic
 ## TU TURNO
 
 ### 1. Fase de Mando
-1. **+1 PM** (los dos jugadores).
+1. **+1 PM para ti.** Él también gana 1 ahora: en cada fase de Mando, sea de quien sea, ganáis 1 PM los dos. Así él tiene PM para reaccionar en tu turno.
 2. **Doctrina de combate:** elígela ahora; dura hasta tu siguiente Mando. Cada una, una vez por partida, salvo **Asalto, que puedes usar dos veces** (Hermandad de asalto).
    - **Asalto:** puedes cargar después de avanzar.
    - **Devastador:** tus armas a distancia ganan [Assault] (disparar tras avanzar).
@@ -103,7 +103,7 @@ Todo lo que hace esta lista, ordenado por el momento en que se usa. Fuentes: fic
 ## SU TURNO
 
 ### Su Mando
-- **+1 PM para ti también.** Es tu PM del turno rival: guárdalo para Armadura de desprecio, Heroic Intervention o Rapid Ingress.
+- **+1 PM para ti** (y +1 para él). Es tu PM del turno rival: guárdalo para Armadura de desprecio, Heroic Intervention o Rapid Ingress.
 
 ### Su Movimiento (al final)
 | Estratagema | PM | Uso |
