@@ -6,8 +6,8 @@ Guía operativa del entrenador. Las fuentes de cada concepto, con su edición, e
 
 ---
 
-## 0. El mapa: 5 objetivos y la cuenta de PV
-Cada despliegue de 11ª tiene **5 objetivos**:
+## 0. El mapa: 5 o 6 objetivos y la cuenta de PV
+Cada despliegue de 11ª tiene **5 o 6 objetivos** (6 cuando hay dos centrales):
 
 | Objetivo | Para ti | Uso típico |
 |---|---|---|

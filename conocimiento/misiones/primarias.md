@@ -2,11 +2,11 @@
 
 **Qué es:** las 25 misiones primarias del mazo de misiones *Chapter Approved 2026-27*, organizadas por Force Disposition, con cómo puntúa cada una y consejos de novato. Sirve para `/preparar-partida` y para entrenar la elección de disposición.
 
-**Fecha:** 2026-11-25
+**Fecha:** 2026-11-25 · revisado con el texto de las 25 cartas el 2026-12-20
 
 **Fuentes:**
 - **Furriel** (thefurriel.com, proyecto de aficionados no oficial), herramienta `mission_matchup`: nombre en inglés, traducción al español (traducción de Furriel, no oficial), focos y resumen de cada primaria. Furriel cita como fuentes de las misiones: Wahapedia, Cadetcraft y Warhammer Community. Reglas: *"powered by Wahapedia"*. Versión de datos: `mfm1.6-bsdataf015101-mfmsrc0c837ed-wh202611230143-45994f14` (Munitorum Field Manual 1.6, BSData wh40k-11e).
-- **Wahapedia**, página del mazo: https://wahapedia.ru/wh40k11ed/the-rules/mission-deck-2026-27 — contrastados los PV y momentos de las 10 primarias de Take and Hold y Purge the Foe (ver "Verificación" al final).
+- **Wahapedia**, página del mazo: https://wahapedia.ru/wh40k11ed/the-rules/mission-deck-2026-27 — contrastadas las 25 primarias (ver "Verificación" al final).
 - Los resúmenes están redactados con nuestras palabras. **Para el texto exacto de una carta, mira la carta o Wahapedia.**
 
 ---
@@ -26,7 +26,9 @@ Hay 5 disposiciones: **Take and Hold**, **Purge the Foe**, **Priority Assets**, 
 - **Casa** = tu objetivo de casa (*home objective*). **Casa del rival** = el suyo.
 - **Fin de tu fase de Mando** = puntúas al empezar tu turno, por lo que tenías *al final del turno del rival*: hay que **aguantar** el objetivo durante el turno enemigo.
 - **Fin de tu turno** = puntúas lo que tienes después de mover, disparar y cargar: hay que **llegar**.
-- **Ronda 5:** en las 10 primarias verificadas en Wahapedia (Take and Hold y Purge the Foe), lo que se cobra "al final de tu fase de Mando" pasa a cobrarse **al final de tu turno** en la ronda 5. En las otras 15 esto está **sin verificar** (es probable que funcione igual, pero confírmalo en la carta).
+- **Ronda 5:** en todas las primarias, lo que se cobra "al final de tu fase de Mando" pasa a cobrarse **al final de tu turno** en la ronda 5.
+- **Acciones:** se empiezan en tu fase de Disparo y esa unidad ya no dispara ni carga. Cada carta dice si es **una por turno** o sin límite (una unidad por objetivo), y si se completa **al momento** o al final del turno.
+- **Estado:** las 25 cartas están contrastadas con el texto de Wahapedia el 2026-12-20. Si tu carta física dice otra cosa, manda la carta (algunas cambiaron en diciembre).
 
 ---
 
@@ -104,7 +106,7 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 - **Cómo puntúa:**
   - Cualquier ronda, **fin de tu turno**: 3 PV si una unidad tuya en un objetivo destruye una unidad enemiga, o si destruyes una unidad enemiga que empezó el turno en un objetivo.
   - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por objetivo controlado (sin tu casa).
-  - **Fin de tu turno**: 3 PV si controlas un objetivo (sin tu casa) que no controlabas al empezar el turno. Furriel lo pone "desde la ronda 2"; Wahapedia no deja clara la ronda → **ronda sin verificar**.
+  - Desde la ronda 2, **fin de tu turno**: 3 PV si controlas un objetivo (sin tu casa) que no controlabas al empezar el turno.
 - **Consejos:**
   - Dispara desde los objetivos: así el 3 PV de muerte te sale casi siempre.
   - Las unidades del rival repartidas por los cuartos suelen ser pequeñas y fáciles de matar: son tu 3 PV de cada turno.
@@ -120,7 +122,7 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 - **Cómo puntúa:**
   - Cualquier ronda, **fin de tu turno**: 3 PV si destruyes al menos una unidad enemiga.
   - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por objetivo controlado (sin tu casa).
-  - **Fin de tu turno**: 3 PV si tomas un objetivo (sin tu casa) que no tenías al empezar el turno. Furriel: desde la ronda 2; Wahapedia no deja clara la ronda → **ronda sin verificar**.
+  - Desde la ronda 2, **fin de tu turno**: 3 PV si tomas un objetivo (sin tu casa) que no tenías al empezar el turno.
   - **Fin de la batalla**: 5 PV si controlas algún objetivo central.
 - **Consejos:**
   - El rival va a llenar objetivos de unidades duras: elige qué objetivo vaciar cada turno y concentra todo ahí.
@@ -134,7 +136,7 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
   - Cualquier ronda, **fin de tu turno**: 3 PV si destruyes al menos una unidad enemiga.
   - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV si controlas algún objetivo fuera de casa.
   - Desde la ronda 2, **fin de tu turno**: 5 PV si destruiste más unidades enemigas este turno de las que perdiste en el turno anterior.
-  - Furriel añade "5 PV al final de tu turno por controlar la casa del rival"; **Wahapedia lo pone al final de la batalla** (5 PV). → **Discrepancia: fíate de Wahapedia/la carta.**
+  - Desde la ronda 2, **fin de tu turno**: 5 PV si controlas la casa del rival.
 - **Consejos:**
   - La cuenta "maté más de las que perdí" premia no regalar unidades: no dejes unidades baratas expuestas que le den muertes fáciles.
   - Un solo objetivo fuera de casa basta para los 4 PV: no hace falta repartirse.
@@ -146,7 +148,7 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 - **Cómo puntúa:**
   - Cualquier ronda, **fin de tu turno**: 3 PV si destruyes al menos una unidad enemiga.
   - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV si controlas algún objetivo fuera de casa; 6 PV si controlas más objetivos que el rival.
-  - **Fin de tu turno**: 4 PV si destruiste más unidades este turno de las que perdiste en el anterior. Furriel: desde la ronda 2; Wahapedia no deja clara la ronda → **ronda sin verificar**.
+  - Desde la ronda 2, **fin de tu turno**: 4 PV si destruiste más unidades este turno de las que perdiste en el anterior.
 - **Consejos:**
   - El rival quiere el centro y hacer acciones: mata a las unidades que se quedan haciendo acciones y quítale objetivos.
   - "Más objetivos que el rival" (6 PV) es la parte gorda: no basta con matar, hay que ocupar.
@@ -185,11 +187,10 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Asegurar el activo (*Secure Asset*)
 - **Sale con:** Priority Assets vs Take and Hold.
 - **Focos:** acciones, objetivos, centro, bajas. Disputados: objetivos. Solo del rival: casa del rival.
-- **Cómo puntúa (Furriel; PV sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Una vez por turno, acción "asegurar el activo" desde un objetivo que no sea tu casa; se completa si lo controlas al final del turno: 4 PV.
   - 2 PV si cae una unidad enemiga que empezó el turno en un objetivo central.
-  - Desde la ronda 2: 4 PV si tienes algún objetivo fuera de casa y 4 PV si tienes 3 o más.
-  - Momento exacto de cada condición (fin de fase de Mando / fin de turno): **sin verificar**.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV si tienes algún objetivo fuera de casa y 4 PV si controlas 3 o más.
 - **Consejos:**
   - Usa para la acción una unidad barata, no la que tiene que disparar.
   - Tres objetivos es el objetivo de cada turno; el rival (Take and Hold) peleará cada uno.
@@ -198,9 +199,9 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Enlace vital (*Vital Link*)
 - **Sale con:** Priority Assets vs Purge the Foe.
 - **Focos:** centro, acciones, marcadores, casa del rival. No hay disputados. Solo del rival: bajas, objetivos.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - **Fin de tu turno**: 2 PV si tienes un objetivo central, +1 PV por cada marcador tuyo en él (pones uno por turno con una acción).
-  - Desde la ronda 2: 4 PV por algún objetivo fuera de casa, +4 PV si uno de ellos es central.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por algún objetivo fuera de casa, +4 PV si uno de ellos es central.
   - **Fin de la batalla**: 10 PV si controlas la casa del rival.
 - **Consejos:**
   - Todo pasa por el centro: ocúpalo pronto con algo duro y no lo sueltes.
@@ -210,9 +211,9 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Sabotaje (*Sabotage*)
 - **Sale con:** Priority Assets vs Priority Assets (espejo).
 - **Focos:** acciones, objetivos, territorio rival. Todo disputado.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Tus unidades sabotean con una acción, cada una desde un objetivo distinto que no sea tu casa; se completa si controlan el objetivo al final del turno: 3 PV por unidad, +2 PV si el objetivo está en territorio rival.
-  - Desde la ronda 2: 4 PV por tener algún objetivo fuera de casa.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por tener algún objetivo fuera de casa.
 - **Consejos:**
   - Cuantas más unidades sabotean a la vez, más PV: lleva varias unidades baratas.
   - Los objetivos en su mitad valen 5 por unidad: compensa empujar.
@@ -221,11 +222,11 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Extraer la reliquia (*Extract Relic*)
 - **Sale con:** Priority Assets vs Disruption.
 - **Focos:** centro, acciones, marcadores, escenografía, bajas. Todo disputado (el rival juega la carta "espejo" Localizar y negar).
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Desde un objetivo central, una vez por turno, barrido de sensores que retira un marcador (de los que escondió el rival): 4 PV.
   - 3 PV si cae una unidad enemiga que empezó en un objetivo.
   - 4 PV (5 PV al final de la batalla) si solo queda un marcador del rival y tus unidades ocupan su zona sin enemigos.
-  - Desde la ronda 2: 4 PV por algún objetivo fuera de casa.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por algún objetivo fuera de casa.
 - **Consejos:**
   - Controla el centro: desde ahí haces la acción cada turno.
   - Al final interesa quedarte en la zona del último marcador y que no haya enemigos: prepara una unidad para limpiarla.
@@ -234,10 +235,10 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Operación de vanguardia (*Vanguard Operation*)
 - **Sale con:** Priority Assets vs Reconnaissance.
 - **Focos:** acciones, escenografía, territorio rival, casa del rival. Disputado: escenografía.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Una vez por turno, una unidad en una zona de escenografía del territorio rival hace la operación; si al final del turno no hay enemigos en esa zona: 4 PV.
   - 2 PV si destruyes al menos una unidad en tu turno.
-  - Desde la ronda 2: 4 PV por algún objetivo fuera de casa.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por algún objetivo fuera de casa.
   - **Fin de la batalla**: 10 PV si controlas la casa del rival.
 - **Consejos:**
   - Necesitas unidades que lleguen a su mitad y se metan en escenografía.
@@ -251,10 +252,10 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Trampa mortal (*Death Trap*)
 - **Sale con:** Disruption vs Take and Hold.
 - **Focos:** acciones, escenografía, marcadores, bajas. No hay disputados. Solo del rival: objetivos, territorio rival.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Con una acción en tu fase de Disparo minas zonas de escenografía fuera de tu zona de despliegue, o en objetivos que no son tu casa (un marcador en cada una).
   - **Fin de tu turno**: 2 PV por zona minada ese turno, +3 PV si es un objetivo; 3 PV si cae una unidad enemiga que empezó el turno en una zona minada.
-  - Desde la ronda 2: 4 PV por algún objetivo fuera de casa.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por algún objetivo fuera de casa.
 - **Consejos:**
   - Mina donde el rival tiene que ir (sus objetivos), así luego cobras al matarle allí.
   - La acción es en fase de Disparo: la unidad que mina normalmente no dispara; usa unidades baratas.
@@ -263,10 +264,10 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Acción dilatoria (*Delaying Action*)
 - **Sale con:** Disruption vs Purge the Foe.
 - **Focos:** bajas, centro, objetivos. Disputados: bajas y objetivos. Solo tuyo: centro. Solo del rival: casa del rival.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Cualquier ronda: 2 PV por cada unidad enemiga que destruyes en tu turno.
-  - Desde la ronda 2, **fin de tu fase de Mando**: 4 PV si tienes algún objetivo que no sea una casa.
-  - **Fin de tu turno**: 3 PV si controlas a la vez un objetivo central y uno de expansión.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV si controlas algún objetivo fuera de casa.
+  - Desde la ronda 2, **fin de tu turno**: 3 PV si controlas a la vez un objetivo central y uno de expansión.
 - **Consejos:**
   - Cada muerte suma: busca unidades pequeñas del rival.
   - Central + expansión a la vez: reparte dos unidades, no las juntes.
@@ -275,11 +276,11 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Localizar y negar (*Locate and Deny*)
 - **Sale con:** Disruption vs Priority Assets.
 - **Focos:** escenografía, marcadores, acciones, centro, bajas. Todo disputado (el rival juega Extraer la reliquia).
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Al empezar la batalla escondes tus marcadores en 5 zonas de escenografía fuera de tu despliegue; con una acción desde un objetivo central se retira uno por turno.
   - 4 PV si cae una unidad enemiga que empezó en un objetivo.
   - 4 PV (5 PV al final de la batalla) si solo queda uno de tus marcadores y tienes unidades en su zona sin enemigos.
-  - Desde la ronda 2: 4 PV por algún objetivo fuera de casa.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por algún objetivo fuera de casa.
 - **Consejos:**
   - Esconde los marcadores en zonas que tú puedas ocupar luego.
   - Defiende el centro para que el rival no te retire marcadores.
@@ -288,7 +289,7 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Desbordar (*Outmanoeuvre*)
 - **Sale con:** Disruption vs Disruption (espejo).
 - **Focos:** objetivos, casa del rival. Todo disputado.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - 10 PV cada vez que acabas tu turno controlando la casa del rival.
   - Por cada objetivo que controlas fuera de casa: 4 PV al final de tu turno en la ronda 1; 5 PV al final de tu fase de Mando en las rondas 2 y 3; 6 PV al final de tu turno desde la ronda 4.
 - **Consejos:**
@@ -299,10 +300,10 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Humo y espejos (*Smoke and Mirrors*)
 - **Sale con:** Disruption vs Reconnaissance.
 - **Focos:** acciones, marcadores, territorio rival. Disputados: acciones y marcadores. Solo del rival: objetivos.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Con una acción en tu fase de Disparo pones señuelos en objetivos que no son tu casa (marcador; se completa si controlas el objetivo al final del turno).
   - **Fin de tu turno**: 2 PV por objetivo con señuelo, +2 PV si está en territorio rival.
-  - Desde la ronda 2: 4 PV por algún objetivo fuera de casa.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por algún objetivo fuera de casa.
   - **Fin de la batalla**: 10 PV con 4 señuelos o más.
 - **Consejos:**
   - El rival (Vigilar al enemigo) retira tus marcadores moviéndose a esos objetivos: protégelos.
@@ -316,10 +317,10 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Barrido de reconocimiento (*Reconnaissance Sweep*)
 - **Sale con:** Reconnaissance vs Take and Hold.
 - **Focos:** dispersión, bajas, objetivos. Disputados: objetivos y bajas. Solo tuyo: dispersión.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - **Fin de tu turno**: 3 PV con unidades en 3 cuartos de mesa distintos (enteras dentro y a más de 6" del centro), 6 PV si son los 4.
   - 1 PV por unidad enemiga destruida en tu turno.
-  - Desde la ronda 2: 3 PV por algún objetivo fuera de casa.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 3 PV por algún objetivo fuera de casa.
 - **Consejos:**
   - Lleva unidades pequeñas que puedan estar en cada cuarto.
   - "Enteras dentro y a más de 6" del centro": mide bien al final del turno.
@@ -328,10 +329,10 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Triangulación (*Triangulation*)
 - **Sale con:** Reconnaissance vs Purge the Foe.
 - **Focos:** acciones, marcadores, objetivos. Disputados: marcadores y objetivos. Solo del rival: bajas, casa del rival.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Desde la ronda 2, una vez por turno, triangulas un objetivo que no sea tu casa con una acción en tu fase de Disparo (marcador si lo controlas al final del turno).
-  - **Fin de tu turno**: 3, 6 o 10 PV con 1, 2 o 3 objetivos triangulados.
-  - Desde la ronda 2: 4 PV por algún objetivo fuera de casa.
+  - Desde la ronda 2, **fin de tu turno**: 3, 6 o 10 PV con 1, 2 o 3 (o más) objetivos triangulados.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por algún objetivo fuera de casa.
   - **Fin de la batalla**: 10 PV si controlas 4 objetivos o más.
 - **Consejos:**
   - Solo una acción por turno: triangula desde la ronda 2 sin fallar ninguna.
@@ -341,9 +342,9 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Buscar y rastrear (*Search and Scour*)
 - **Sale con:** Reconnaissance vs Priority Assets.
 - **Focos:** centro, objetivos, escenografía, bajas, defensa. Disputada: escenografía.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Cualquier ronda: 3 PV si acabas tu turno en un objetivo central; 2 PV si cae una unidad enemiga que empezó el turno en escenografía.
-  - Desde la ronda 2: 4 PV por objetivo controlado fuera de casa.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por objetivo controlado fuera de casa.
   - **Fin de la batalla**: 5 PV si no queda ninguna unidad enemiga entera dentro de tu territorio.
 - **Consejos:**
   - El rival (Operación de vanguardia) se meterá en escenografía de tu mitad: mátalo allí (2 PV) y limpia tu territorio para el final.
@@ -353,10 +354,11 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Vigilar al enemigo (*Surveil the Foe*)
 - **Sale con:** Reconnaissance vs Disruption.
 - **Focos:** acciones, objetivos, marcadores. Disputados: acciones y marcadores. Solo tuyo: objetivos.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Con una acción en tu fase de Disparo vigilas unidades enemigas a 18" y visibles: 4 PV si vigilas alguna, salvo que todas estén junto a objetivos con marcadores.
   - Mover una unidad a un objetivo con marcadores del rival los retira.
-  - Desde la ronda 2: 4 PV por algún objetivo fuera de casa; 4 PV por tener más que el rival; 5 PV si al final de tu turno no queda ningún marcador del rival.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por algún objetivo fuera de casa; 4 PV por tener más que el rival.
+  - Desde la ronda 2, **fin de tu turno**: 5 PV si no queda ningún marcador del rival.
 - **Consejos:**
   - Retirar sus señuelos (Humo y espejos) te da puntos a ti y se los quita a él.
   - La unidad que vigila necesita línea de visión a 18": no la escondas del todo.
@@ -365,9 +367,10 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 ### Reunir información (*Gather Intel*)
 - **Sale con:** Reconnaissance vs Reconnaissance (espejo).
 - **Focos:** centro, acciones, marcadores, casa del rival. Todo disputado.
-- **Cómo puntúa (Furriel; sin contrastar en Wahapedia):**
+- **Cómo puntúa (contrastado con Wahapedia):**
   - Ronda 1: 6 PV si acabas tu turno en un objetivo central.
-  - Desde la ronda 2: 4 PV por algún objetivo fuera de casa; 7 PV por cada unidad que completa la acción "extraer información" en un objetivo (deja marcador).
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 4 PV por algún objetivo fuera de casa.
+  - Desde la ronda 2, **fin de tu turno**: 7 PV por cada unidad que completa la acción "extraer información" en un objetivo (deja marcador).
   - **Fin de la batalla**: 5 PV con 3 marcadores tuyos en juego; 5 PV si uno está en la casa del rival.
 - **Consejos:**
   - Ronda 1: llega al centro (6 PV).
@@ -389,11 +392,11 @@ Ejemplo completo con una lista de Ultramarines (Take and Hold / Purge the Foe): 
 
 ## Verificación y huecos
 
-- **Contrastado con Wahapedia** (PV y momento): las 10 primarias de Take and Hold y Purge the Foe. Cuadran con Furriel salvo:
-  - **Picadora de carne:** Furriel pone los 5 PV por la casa del rival "al final de tu turno"; Wahapedia los pone **al final de la batalla**. Se ha seguido Wahapedia.
-  - **Ronda 5:** Furriel no lo dice, pero Wahapedia indica que en estas 10 lo que se cobra al final de la fase de Mando pasa al **final de tu turno** en la ronda 5.
-  - **Purgar y asegurar, Fuerza imparable, Ira del destructor:** Furriel dice "desde la ronda 2" para el bonus de objetivo nuevo / "maté más de las que perdí"; Wahapedia no deja clara la ronda → **sin verificar**.
-- **No contrastadas con Wahapedia** (solo Furriel): las 15 de Priority Assets, Disruption y Reconnaissance. Sus PV salen de Furriel; el momento exacto de algunas condiciones está **sin verificar**.
-- **Asignación casilla a casilla de la matriz:** viene de Furriel. Wahapedia confirma qué 5 primarias tiene cada carta y que en espejo se juega la misma, pero en su texto no aparece explícito qué símbolo rival lleva a cada una.
-- **Tope de 15 por ronda:** según el FAQ de Wahapedia, los PV de final de batalla no cuentan para él.
-- Las 25 combinaciones las resolvió `mission_matchup` sin errores.
+- **Las 25 cartas están contrastadas con el texto de Wahapedia** (PV, ronda y momento) el 2026-12-20: https://wahapedia.ru/wh40k11ed/the-rules/mission-deck-2026-27
+- **Cambios respecto a la versión anterior de esta ficha:**
+  - **Picadora de carne:** los 5 PV por la casa del rival se cobran **al final de tu turno desde la ronda 2**, no al final de la batalla.
+  - **Purgar y asegurar, Fuerza imparable, Ira del destructor:** el bono de objetivo nuevo y el de "maté más de las que perdí" empiezan en la **ronda 2**.
+  - **Ronda 5:** en las 25, lo que se cobra al final de la fase de Mando pasa al **final de tu turno**.
+- **Al momento (no al final del turno):** minar una zona (Trampa mortal), vigilar (Vigilar al enemigo) y saquear (secundaria Saquear). Aunque maten después a esa unidad, los PV están ganados.
+- **Asignación casilla a casilla de la matriz:** viene de Furriel (`mission_matchup`).
+- **Tope de 15 por ronda:** según el FAQ, los PV de final de batalla no cuentan para él.
