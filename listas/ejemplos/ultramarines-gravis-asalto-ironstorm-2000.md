@@ -1,5 +1,7 @@
 # Ultramarines — Gravis + Hermandad de asalto + Ironstorm (2000)
 
+> ⚠️ Con el MFM v1.7 (2026-12-09) esta lista suma 2070 puntos: ya no es legal a 2000. Sirve solo como ejemplo de formato.
+
 > **Ejemplo.** Ficha real de una lista de un jugador novato, tal como la deja `/revisar-lista`: análisis con Furriel, cambios propuestos y plan de batalla completo. Las menciones a «tu colección» se refieren a las miniaturas de ese jugador. Úsala como modelo para las tuyas.
 
 - **Tamaño:** Fuerza de Choque / Strike Force (2000)

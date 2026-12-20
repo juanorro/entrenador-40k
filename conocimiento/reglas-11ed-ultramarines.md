@@ -23,6 +23,12 @@ Resumen hecho por el entrenador el 2026-11-25 a partir de Wahapedia 11ª, Warham
 - **Hermandad de asalto** (1 DP, Ocupar y mantener): Doctrina de Asalto una vez más por partida. Asalto furioso (Upgrade 10): Sustained Hits 1 en combate contra lo que no sea monstruo o vehículo. Estratagemas: Armadura de desprecio (-1 FP a quien te ataca), Deber en la muerte (los modelos muertos pueden combatir con 4+), Poderío genoforjado ([Lance] en combate).
 - **Punta de lanza Tormenta de Hierro** (1 DP, Purgar al enemigo): los VEHICLE que no sean WALKER repiten 1 impactar y 1 herir a distancia. Espíritu máquina formidable (Upgrade 25): invulnerable 5+ y recupera 1 herida. Estratagemas: Doctrina del cazacabezas (Lethal Hits contra monstruos y vehículos), Cerámita en capas (No hay dolor 5+ contra mortales), Poderío del espíritu máquina (ignora modificadores).
 
+## Otros destacamentos consultados (Wahapedia 11ª, 2026-12-20)
+- **Gravis Siege Force** (1 DP, Ocupar y mantener, Unique: Gravis): las unidades GRAVIS en rango de un objetivo tienen -1 a ser heridas por ataques con F mayor que su R. Immovable Conquerors (Upgrade 15): +1 CO. Estratagemas: Annihilating Force (Lethal Hits), Stand Unyielding (al final de tu Movimiento, asegura un objetivo que controle una unidad GRAVIS), Suppression Volleys (tira battle-shock con -1 una unidad impactada).
+
+## Puntos: MFM v1.7 (2026-12-09)
+Suben, entre otros: Calgar 200, Guardianes de Ultramar 135, Bladeguard ×6 190, Redentor 180 (+10 plasma), Repulsor Ejecutor 270 (+10 láser), Erradicadores de fusión ×3 110, Asalto furioso 15. Bajan: Intercesores ×5 80, retrorreactores ×5 90. Toda lista hecha con v1.6 hay que volver a sumarla.
+
 ## Unidades
 - **Guardianes de Ultramar** (Support): Raise the Banner (objetivo asegurado si lo controlan al final de tu Movimiento), Strategium Command (tras desplegar, hasta 3 unidades a reserva estratégica).
 
