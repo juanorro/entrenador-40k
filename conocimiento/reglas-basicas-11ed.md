@@ -74,7 +74,7 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([09.04]–[09.07],
   - **Desperate Escape:** obligatoria si está en battle-shock. Cada modelo hace una tirada de peligro (1-2 = 1 herida mortal) y puede atravesar modelos enemigos. Si la unidad la usa sin estar en battle-shock, después tiene que hacer una tirada de battle-shock.
 - **Atravesar modelos:** puedes pasar a través de modelos amigos y por cualquier hueco por el que quepa la peana. **No** puedes atravesar peanas enemigas ni acabar encima de otro modelo.
   - Durante el movimiento sí puedes pasar por la zona de amenaza enemiga, pero no acabar dentro de ella (solo cargando se acaba trabado).
-- **MONSTER/VEHICLE [17.01]:** en movimiento normal y en avance pueden atravesar modelos amigos y enemigos, pero no otros MONSTER/VEHICLE. Una FAQ lo extiende a otros tipos de movimiento.
+- **MONSTER/VEHICLE [17.01]:** en movimiento normal y en avance pueden atravesar modelos amigos y enemigos, incluidos MONSTER/VEHICLE amigos (desde diciembre de 2026), pero no MONSTER/VEHICLE **enemigos**. Una FAQ lo extiende a otros tipos de movimiento.
 - **Super-Heavy Walker [24.35]:** atraviesa modelos (salvo TITANIC) y terreno de 4" de alto o menos.
 - **Escenografía [13.02], [13.06]:**
   - **Expuesta** (cráteres, alambradas) y **ligera** (barricadas, muretes): cualquier modelo la cruza sin problema.
@@ -180,7 +180,7 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([04], [05], [06], 
 - **Lone Operative [24.24]:** si no va unida a otra unidad, no es visible a más de 12" (o X"). Tampoco se le puede disparar con [INDIRECT FIRE] desde más lejos.
   - Una unidad unida solo la tiene si todos sus modelos la tienen.
 - **Stealth [24.33]:** si todos los modelos la tienen, la unidad tiene cobertura contra todos los ataques a distancia.
-- **Ignores Cover [24.18]:** anula la cobertura, también la de Stealth.
+- **Ignores Cover [24.18]:** anula la cobertura, **salvo la de Stealth** (cambio de diciembre de 2026).
 
 **Secuencia de ataque y reparto de heridas [05]**
 - El orden es impactar → herir → salvar → daño.
@@ -316,6 +316,7 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([01.06], [01.07], 
 Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([08.02.01], [15])
 
 - **Ganancia:** en **cada** fase de Mando (la tuya y la del rival), los dos jugadores ganan 1 PM. Eso hace **2 PM por ronda** para cada uno.
+- **PM extra por el señor de la guerra:** desde diciembre de 2026 todas las facciones tienen personajes que dan +1 PM por ronda si son el señor de la guerra y siguen vivos (Strategic Commander; en Marines, Estratega transhumano). Cuenta con que el rival tenga 3 PM por ronda. Fuente: https://www.tabletopbattles.com/40k-the-december-2026-balance-update-overview
 - **Límite de PM extra por ronda:** no lo encontré en 11ª. → **SIN VERIFICAR.**
 - **Reglas de uso [15.01]:**
   - Cada estratagema se puede usar **una sola vez por fase**, aunque varias veces en la partida.
@@ -359,7 +360,7 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([10.06], [17], [24
 - **Dispararles cuando están trabados:** se puede desde unidades que no estén trabadas con ellos, con -1 a impactar y sin [BLAST] [17.03].
 - **Damaged X [24.39]:** mientras le queden X heridas o menos, el modelo tiene **-1 a impactar**.
 - **Deadly Demise X [24.08]:** al ser destruido, y después de los desembarcos de emergencia, se tira 1D6. Con un **6**, cada unidad a **6"** o menos sufre X heridas mortales.
-- **Moverse a través [17.01]:** en movimiento normal o avance pueden atravesar modelos amigos y enemigos, pero no otros MONSTER/VEHICLE. Con el terreno denso, ver la sección 3.
+- **Moverse a través [17.01]:** en movimiento normal o avance pueden atravesar modelos amigos y enemigos, pero no MONSTER/VEHICLE **enemigos**. Con el terreno denso, ver la sección 3.
 - **Cobertura:** las reglas de terreno solo dan cobertura por estar dentro del área a INFANTRY, BEASTS y SWARM. Un vehículo o monstruo solo la tiene si **no es totalmente visible** por el terreno que hay en medio. Según WC, vehículos y monstruos no usan las áreas de terreno para tener cobertura, pero sí pueden ponerse detrás de ruinas o árboles.
 - **Heroic Intervention:** un VEHICLE solo puede hacerla si además es CHARACTER o WALKER.
 - **Crushing Impact:** ver la sección 10.

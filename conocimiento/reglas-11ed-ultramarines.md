@@ -25,9 +25,11 @@ Resumen hecho por el entrenador el 2026-11-25 a partir de Wahapedia 11ª, Warham
 
 ## Otros destacamentos consultados (Wahapedia 11ª, 2026-12-20)
 - **Gravis Siege Force** (1 DP, Ocupar y mantener, Unique: Gravis): las unidades GRAVIS en rango de un objetivo tienen -1 a ser heridas por ataques con F mayor que su R. Immovable Conquerors (Upgrade 15): +1 CO. Estratagemas: Annihilating Force (Lethal Hits), Stand Unyielding (al final de tu Movimiento, asegura un objetivo que controle una unidad GRAVIS), Suppression Volleys (tira battle-shock con -1 una unidad impactada).
+- **Deathwatch Support** (1 DP, Trastorno, sin Unique): permite aliar **una** unidad KILL TEAM y **un** CHARACTER de la Deathwatch, sin tope de puntos (cambio de diciembre de 2026). Mission Tactics según la doctrina activa: Devastador da Sustained Hits 1, Táctica da Lethal Hits, Asalto da Precision a 9".
+- **Terminator Storm Force** (1 DP, Activos prioritarios, Unique: Terminator): +1 a cargar a las unidades TERMINATOR. Veteranos despiadados (1 PM, tu Disparo: Lethal Hits y Sustained Hits 1), Extracción en cañonera (1 PM, final del Combate rival: vuelve a reserva una unidad no trabada), Fortaleza dreadnought táctica (2 PM: -1 al daño). Una unidad unida a Marneus Calgar cuenta como TERMINATOR.
 
 ## Puntos: MFM v1.7 (2026-12-09)
-Suben, entre otros: Calgar 200, Guardianes de Ultramar 135, Bladeguard ×6 190, Redentor 180 (+10 plasma), Repulsor Ejecutor 270 (+10 láser), Erradicadores de fusión ×3 110, Asalto furioso 15. Bajan: Intercesores ×5 80, retrorreactores ×5 90. Toda lista hecha con v1.6 hay que volver a sumarla.
+Suben, entre otros: Guilliman 430, Calgar 200, Impulsor 90, Thunderstrike 155, Guardianes de Ultramar 135, Bladeguard ×6 190, Redentor 180 (+10 plasma), Repulsor Ejecutor 270 (+10 láser), Erradicadores de fusión ×3 110, Asalto furioso 15. Bajan: Intercesores ×5 80, retrorreactores ×5 90. Toda lista hecha con v1.6 hay que volver a sumarla.
 
 ## Unidades
 - **Guardianes de Ultramar** (Support): Raise the Banner (objetivo asegurado si lo controlan al final de tu Movimiento), Strategium Command (tras desplegar, hasta 3 unidades a reserva estratégica).

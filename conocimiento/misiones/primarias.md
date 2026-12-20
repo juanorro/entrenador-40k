@@ -90,12 +90,13 @@ Las 25 casillas las ha resuelto `mission_matchup` (15 llamadas: 5 espejos + 10 p
 - **Sale con:** Take and Hold vs Disruption.
 - **Focos:** objetivos, territorio rival. No hay focos disputados. Solo del rival: acciones, escenografía, marcadores, bajas.
 - **Cómo puntúa:**
-  - Cualquier ronda, **fin de tu turno**: 2 PV por cada objetivo (sin tu casa) que controlas y no controlabas al empezar el turno.
-  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 3 PV por objetivo que controlas, y +3 PV por cada uno de ellos que esté en territorio del rival.
+  - ⚠️ **Cambió en diciembre de 2026** (fuente: https://www.tabletopbattles.com/40k-the-december-2026-balance-update-overview; la carta impresa es anterior).
+  - Cualquier ronda, **fin de tu turno**: 2 PV si controlas algún objetivo (sin tu casa) que no controlabas al empezar el turno. Son 2 en total, no por objetivo.
+  - Desde la ronda 2, **fin de tu fase de Mando** (ronda 5: fin de tu turno): 3 PV por objetivo que controlas **sin contar tu casa**, y +3 PV por cada uno de ellos que esté en territorio del rival.
 - **Consejos:**
   - Los objetivos en su mitad valen el doble (6 PV). Hay que cruzar la mesa, no quedarse en casa.
   - El rival minará escenografía y objetivos: no aparques unidades caras dentro de zonas que él pueda señalar sin necesidad.
-  - Robar objetivos que él tenía también te da 2 PV cada uno en tu turno.
+  - Robar un objetivo nuevo en tu turno da 2 PV, una vez por turno.
 
 ### Purgar y asegurar (*Purge and Secure*)
 - **Sale con:** Take and Hold vs Reconnaissance.
