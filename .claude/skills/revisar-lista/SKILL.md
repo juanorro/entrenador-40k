@@ -29,6 +29,7 @@ Las traducciones que compruebes de la facción del jugador apúntalas en **su** 
 | Intercesores de Asalto con propulsores de salto | Assault Intercessors with Jump Packs |
 | Estandarte de Macragge | Banner of Macragge |
 | Asalto furioso | Furious Assault |
+- **Exterminadores de la Deathwatch como aliados** (2026-12-29): Furriel cambia los cañones de plasma por cañones de asalto y cuenta 1 miniatura, así que faltan 10 puntos por cañón y el puño sierra (5), y el análisis sale bajo. Súmalos a mano y dilo.
 - Furriel no lee la Force Disposition del texto y da el error MISSING_FORCE_DISPOSITION aunque la lista esté bien: ignóralo.
 - Si ya existe en `listas/` una versión en inglés, úsala.
 
