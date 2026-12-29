@@ -23,6 +23,7 @@ Lee antes: el **plan de batalla** de su lista en `listas/` (parte de ahí y adá
 4. **Mesa y despliegue:** con `mesas-y-despliegues.md`, explica dónde están casa y objetivos centrales, cuánta distancia hay hasta la zona rival y qué tipo de escenografía hay (dónde esconderse, por dónde cargan). Si no sabe la mesa, prepara la más probable y avisa.
 
 ## 3. Ejércitos
+0. **Combos:** saca de la ficha de la lista y de `conocimiento/combos-<faccion>.md` los 3-4 que sirven contra este rival, con la fase y el **orden** de activación, y mételos en la chuleta.
 1. **Su lista:** asigna rol a cada unidad (ancla / martillo / pantalla / mensajero, ver `conocimiento/fundamentos.md` §2), pensando en la primaria y las secundarias elegidas. Si una unidad no tiene rol claro, dilo.
 2. **Amenazas del rival:** las 2-3 unidades que más le pueden hacer daño o quitar puntos. Usa `get_unit` para M, alcance de armas y daño; da el **alcance de amenaza** aproximado (movimiento + alcance) para que mida en mesa.
 3. **Estratagemas:** de sus destacamentos (`get_detachment` y `conocimiento/reglas-11ed-<faccion>.md`), elige 3-4 útiles para *esta* partida, con coste y fase. Para el texto exacto, enlace de Furriel/Wahapedia.

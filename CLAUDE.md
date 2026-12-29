@@ -86,6 +86,7 @@ Se juega la **11ª edición** (Detachment Points, Force Dispositions, mazo de mi
 - `conocimiento/reglas-basicas-11ed.md` — reglamento básico de 11ª con cifras (coherencia, zona de amenaza 2", carga, pile-in, reservas, objetivos, estratagemas de reglamento).
 - `conocimiento/reglas-11ed-<faccion>.md` — reglas de 11ª de su facción: destacamentos, reglas de ejército, Leader/Support.
 - `conocimiento/unidades-<faccion>.md` — qué hacen las habilidades de las unidades del jugador (Wahapedia 11ª). Hay un ejemplo de Ultramarines.
+- `conocimiento/combos-<faccion>.md` — combos comprobados y cosas que se pisan. **Léelo antes de montar o cambiar una lista** y pasa siempre la puerta de misión y combos de `/revisar-lista` (§2b), aunque el jugador no escriba el comando.
 - `conocimiento/macro.md` — cómo se gana una partida: mapa de 5 objetivos y cuenta de PV, expansión y giro, lado fuerte / lado débil, interceptar su giro, reservas y Rapid Ingress, intercambios, primero o segundo.
 - `conocimiento/macro-fuentes.md` — las fuentes de cada concepto de macro (Tabletop Battles 11ª, Warhammer Guild, 1d6chan, Goonhammer), con su edición. Cuando expliques macro al jugador, cita de aquí.
 - `conocimiento/micro.md` — técnicas de mesa con cifras de 11ª: movimiento, pantallas, cargas, combate, bajas, personajes, vehículos, objetivos.

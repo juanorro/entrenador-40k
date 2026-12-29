@@ -1,5 +1,7 @@
 # Ultramarines: habilidades de unidades (11ª edición) — ejemplo de fichero de facción
 
+> Los puntos de estas fichas son anteriores al MFM v1.7 (2026-12-09). Para precios, la app o el MFM. Combos: `combos-ultramarines.md`.
+
 Fuente: Wahapedia 11ª (`/wh40k11ed/`), fichas marcadas "App. Space Marines (11th edition)", consultadas el 2026-11-25. El texto está resumido con mis palabras y las citas son cortas. Lo marcado **SIN VERIFICAR** no aparece en una página de 11ª o es interpretación mía.
 
 Los puntos son orientativos (los de Wahapedia el día de la consulta). Los oficiales los da Furriel / Munitorum Field Manual.

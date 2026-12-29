@@ -41,6 +41,17 @@ Las traducciones que compruebes de la facción del jugador apúntalas en **su** 
 4. Para comparar dos versiones, `compare_lists`.
 Cita las fuentes (Munitorum Field Manual, BSData).
 
+## 2b. Puerta de misión y combos (obligatoria antes de enseñar una lista o un cambio)
+No enseñes una lista, ni un cambio de una sola unidad, sin pasar estos seis puntos. Si un punto no se ha podido comprobar, dilo.
+1. **Misión primero.** Lee `conocimiento/misiones/primarias.md` y mira las **cinco** primarias de su disposición. Para cada una: qué paga, **cuándo** se cobra y qué unidad lo consigue. Si se cobra al final de tu fase de Mando, cuenta lo que **aguanta** el turno rival, no lo que llega.
+2. **Lee la habilidad real de cada unidad** (ficha en `conocimiento/` o Wahapedia 11ª), y las reglas, mejoras y estratagemas de sus destacamentos. No valores una unidad solo por puntos, heridas o CO.
+3. **Tabla de combos:** combo · piezas · fase y orden · qué se gana (con número) · verificado o ⚠️. Mira siempre: personaje + escuadra, doctrina o regla de ejército + estratagema, transporte + carga, mejora + unidad, y quién marca objetivos para otros.
+4. **Lo que se pisa:** reglas repetidas en la misma unidad, repeticiones que no suman, bonos que excluyen a su objetivo habitual y estratagemas que compiten por los mismos PM.
+5. **Que se pueda hacer:** quién puede unirse a quién (Leader y Support), plazas del transporte, límite de copias (3; 6 en línea de batalla y transporte asignado), mejoras permitidas y exclusiones por palabra clave.
+6. **Compara lo que entra con lo que sale** en las cinco primarias, en combos, aguante, antitanque y velocidad. Di también qué se pierde.
+
+Cuentas cortas con los perfiles. Nada de simulaciones largas salvo que el jugador las pida. Los combos comprobados se guardan en `conocimiento/combos-<faccion>.md`: léelo antes y amplíalo después.
+
 ## 3. Explicación
 - Rol de cada unidad (ancla / martillo / pantalla / mensajero, `conocimiento/fundamentos.md` §2) y huecos: ¿quién aguanta objetivos? ¿quién mata blindados? ¿quién hace acciones baratas?
 - Encaje con el destacamento (`get_detachment`) y su Force Disposition: qué misión primaria le va a tocar y si la lista sabe jugarla.
