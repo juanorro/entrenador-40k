@@ -6,7 +6,9 @@ description: Revisa una lista de ejército de Warhammer 40k con Furriel (legalid
 # Revisar lista
 
 ## 1. Obtener la lista
-Texto pegado, fichero de `listas/` o lista de Furriel (`my_lists` → `get_my_list`). Si quiere montar una desde cero, pregunta qué miniaturas tiene (`my_collection` o `perfil.md`) y el tamaño de partida; **solo propón unidades que tenga o diga que va a comprar**.
+Texto pegado, fichero de `listas/` o lista de Furriel (`my_lists` → `get_my_list`). Si quiere montar una desde cero, pregunta qué miniaturas tiene (`my_collection` o `perfil.md`) y el tamaño de partida; **solo propón unidades que tenga o diga que va a comprar**. Excepción: en Tabletop Simulator puede usar cualquier miniatura, así que no limites la lista a su colección.
+
+Antes de proponer nada, lee en `perfil.md` sus **preferencias de lista** y su competición. No vuelvas a proponer lo que ya ha rechazado.
 
 ## 1b. Formato para Furriel
 La app de GW en español exporta nombres que Furriel **no reconoce** (p. ej. "Dreadnought Redentor"). Antes de validar:
@@ -32,6 +34,7 @@ Las traducciones que compruebes de la facción del jugador apúntalas en **su** 
 - **Exterminadores de la Deathwatch como aliados** (2026-12-29): Furriel cambia los cañones de plasma por cañones de asalto y cuenta 1 miniatura, así que faltan 10 puntos por cañón y el puño sierra (5), y el análisis sale bajo. Súmalos a mano y dilo.
 - Furriel no lee la Force Disposition del texto y da el error MISSING_FORCE_DISPOSITION aunque la lista esté bien: ignóralo.
 - Si ya existe en `listas/` una versión en inglés, úsala.
+- **Que Furriel lea bien la lista no se da por hecho:** compara miniaturas, armas y puntos de cada unidad de su respuesta con los tuyos antes de fiarte del total o de los percentiles.
 
 ## 2. Comprobaciones con Furriel
 **Sin Furriel:** dilo al principio. Los puntos, de la app oficial del jugador o del MFM; las fichas, de Wahapedia 11ª con enlace (si no puedes leer la web, pide una captura de la ficha en la app). **No des percentiles, daño esperado ni CO total que no hayas calculado**: si hace falta, calcula a mano con los perfiles (impactar → herir → salvar → daño) y enseña la cuenta. Salta los pasos que solo existen en Furriel.
@@ -52,6 +55,8 @@ No enseñes una lista, ni un cambio de una sola unidad, sin pasar estos ocho pun
 6. **Compara lo que entra con lo que sale** en las cinco primarias, en combos, aguante, antitanque y velocidad. Di también qué se pierde.
 7. **Cada unidad se gana su sitio.** Tabla unidad · puntos · qué pierdes si la quitas, con número. Si un combo aporta menos de lo que cuesta, fuera: que funcione no basta. Si una unidad se repite 3 veces, justifica la tercera frente a otra cosa del mismo precio.
 8. **Una sola lista.** Entrega una recomendación cerrada, no dos opciones para que elija el jugador.
+
+**Si copias una lista de torneo**, di de quién es, en qué evento y qué has cambiado y por qué. Lo que has cambiado no está probado: dilo.
 
 Cuentas cortas con los perfiles. Nada de simulaciones largas salvo que el jugador las pida. Los combos comprobados se guardan en `conocimiento/combos-<faccion>.md`: léelo antes y amplíalo después.
 
@@ -78,7 +83,9 @@ Todo el macro sale de `conocimiento/macro.md` (fuentes en `macro-fuentes.md`): n
 Marca ⚠️ lo que dependa de una regla sin verificar. Si la ficha de una unidad no está en `conocimiento/unidades-<faccion>.md` (créalo si no existe), búscala en Wahapedia 11ª y añádela allí antes de escribir el plan.
 
 ## 4. Guardar
-Si la acepta, guárdala en `listas/<nombre>-<puntos>.md` según `listas/README.md`. Ofrece guardarla también en Furriel con `create_list` (**enséñale el texto antes de guardar**).
+Si la acepta, guárdala en `listas/<nombre>-<puntos>.md` según `listas/README.md`. **Una sola lista vigente:** márcala en la tabla de `listas/README.md` y pon las demás como antiguas o descartadas. Si cambia la lista, revisa también la chuleta y los consejos de `misiones/secundarias.md` §4.
+
+Antes de enseñarla, ejecuta `python3 .claude/skills/revisar-lista/comprobar.py listas/<fichero>.md`: suma los puntos de la tabla y del bloque para copiar y mira que coincidan y no pasen del límite. Ofrece guardarla también en Furriel con `create_list` (**enséñale el texto antes de guardar**).
 
 ## 5. Chuleta por fases
 Ofrece una **chuleta por fases** de la lista en `listas/chuleta-fases-<faccion>.md` (modelo: `listas/ejemplos/chuleta-fases-ultramarines.md`): antes de la partida, inicio de ronda, pasivas por unidad, y cada fase de su turno y del rival con las habilidades y estratagemas (nombre, PM, cuándo, qué hace en una línea), prioridad de PM y tabla de armas. Solo con datos de Furriel y de `conocimiento/`; lo que falte, con «?» o ⚠️, nunca de memoria.

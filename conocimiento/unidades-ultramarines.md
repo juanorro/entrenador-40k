@@ -1,6 +1,6 @@
 # Ultramarines: habilidades de unidades (11ª edición) — ejemplo de fichero de facción
 
-> Los puntos de estas fichas son anteriores al MFM v1.7 (2026-12-09). Para precios, la app o el MFM. Combos: `combos-ultramarines.md`.
+> Puntos revisados el 2026-12-29 con Wahapedia (datos del 2026-12-28, MFM v1.7). Si pasa un mes o sale otra versión del MFM, compruébalos otra vez. Combos: `combos-ultramarines.md`.
 
 Fuente: Wahapedia 11ª (`/wh40k11ed/`), fichas marcadas "App. Space Marines (11th edition)", consultadas el 2026-11-25. El texto está resumido con mis palabras y las citas son cortas. Lo marcado **SIN VERIFICAR** no aparece en una página de 11ª o es interpretación mía.
 
@@ -50,7 +50,7 @@ Los puntos son orientativos (los de Wahapedia el día de la consulta). Los ofici
 ## 1. Marneus Calgar
 URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Marneus-Calgar
 
-**Perfil:** M 6" · R 6 · Sv 2+ · H 6 · L 6+ · OC 1 · **Invulnerable 4+**. Palabras clave: INFANTRY, CHAPTER MASTER, CHARACTER, EPIC HERO, **TERMINATOR**. 180 pts.
+**Perfil:** M 6" · R 6 · Sv 2+ · H 6 · L 6+ · OC 1 · **Invulnerable 4+**. Palabras clave: INFANTRY, CHAPTER MASTER, CHARACTER, EPIC HERO, **TERMINATOR**. 200 pts.
 
 **Arma:** Gauntlets of Ultramar.
 - A distancia: 18", A4, HP 2+, F5, FP -2, D2. Close-quarters y Twin-linked.
@@ -110,7 +110,7 @@ URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Captain-Titus
 ## 4. Bladeguard Veteran Squad
 URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Bladeguard-Veteran-Squad
 
-**Perfil:** M 6" · R 5 · Sv 3+ · H 3 · L 6+ · OC 1 · **Invulnerable 4+**. TACTICUS. 3 a 6 modelos: 90 (3) / 180 (6) pts.
+**Perfil:** M 6" · R 5 · Sv 3+ · H 3 · L 6+ · OC 1 · **Invulnerable 4+**. TACTICUS. 3 a 6 modelos: 95 (3) / 190 (6) pts.
 
 **Armas:** Heavy Bolt Pistol (18", F5, FP -1) y Master-crafted Power Sword (A4, HA 3+, F5, FP -2, D2). El sargento puede llevar pistola neo-volkite o de plasma.
 
@@ -126,7 +126,7 @@ URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Bladeguard-Veteran-Sq
 ## 5. Wardens of Ultramar
 URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Wardens-of-Ultramar-1
 
-**Composición:** 6 modelos EPIC HERO (Aemelia Minervas, Ancient Gadriel, Dainal Kornelius (PSYKER), Gaius Silva, Lucia Vestha y el Veteran Sergeant Metaurus). 115 pts.
+**Composición:** 6 modelos EPIC HERO (Aemelia Minervas, Ancient Gadriel, Dainal Kornelius (PSYKER), Gaius Silva, Lucia Vestha y el Veteran Sergeant Metaurus). 135 pts.
 
 **Perfiles** (la página los lista sin etiquetas claras):
 - Metaurus: R5 · Sv 3+ · H4 · OC2 · invulnerable 4+.
@@ -148,7 +148,7 @@ URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Wardens-of-Ultramar-1
 ## 6. Redemptor Dreadnought
 URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Redemptor-Dreadnought
 
-**Perfil:** M 8" · R 10 · Sv 2+ · H 12 · L 6+ · OC 4 · sin invulnerable. VEHICLE, WALKER. 170 pts.
+**Perfil:** M 8" · R 10 · Sv 2+ · H 12 · L 6+ · OC 4 · sin invulnerable. VEHICLE, WALKER. 180 pts.
 
 **Armas**
 - Heavy Onslaught Gatling Cannon: 24", A12, F6, FP -1, D1, Sustained Hits 2 y Devastating Wounds contra no MONSTRUOS/VEHÍCULOS. Se puede cambiar por el Macro Plasma Incinerator (+10 pts).
@@ -167,7 +167,7 @@ URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Redemptor-Dreadnought
 ## 7. Repulsor Executioner
 URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Repulsor-Executioner
 
-**Perfil:** M 10" · R 12 · Sv 3+ · H 16 · L 6+ · OC 5 · sin invulnerable. VEHICLE, FRAME, TRANSPORT, **SMOKE**. 260 pts (+10 por el Heavy Laser Destroyer).
+**Perfil:** M 10" · R 12 · Sv 3+ · H 16 · L 6+ · OC 5 · sin invulnerable. VEHICLE, FRAME, TRANSPORT, **SMOKE**. 270 pts (+10 por el Heavy Laser Destroyer).
 
 **Armas**
 - Heavy Laser Destroyer: 72", A2, F16, FP -4, D D6+4, Devastating Wounds y Heavy. Se puede cambiar por el Macro Plasma Incinerator.
@@ -210,7 +210,7 @@ URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Gladiator-Lancer
 ## 9. Eradicator Squad with Melta Rifles
 URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Eradicator-Squad-with-Melta-Rifles
 
-**Perfil:** M 5" · R 6 · Sv 3+ · H 3 · L 6+ · OC 1 · sin invulnerable. INFANTRY, **GRAVIS**. 3 a 6 modelos: 100 (3) / 200 (6) pts.
+**Perfil:** M 5" · R 6 · Sv 3+ · H 3 · L 6+ · OC 1 · sin invulnerable. INFANTRY, **GRAVIS**. 3 a 6 modelos: 110 (3) / 200 (6) pts.
 
 **Armas:** cada arma tiene un perfil normal y uno **Hunter**, que solo puede apuntar a MONSTRUOS o VEHÍCULOS.
 
@@ -274,7 +274,7 @@ URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Scout-Squad
 ## 13. Assault Intercessors with Jump Packs
 URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Assault-Intercessors-With-Jump-Packs
 
-**Perfil:** M **12"** · R 5 · Sv 3+ · H 2 · L 6+ · OC 1. FLY, **JUMP PACK**, TACTICUS. 95 (5) / 190 (10) pts.
+**Perfil:** M **12"** · R 5 · Sv 3+ · H 2 · L 6+ · OC 1. FLY, **JUMP PACK**, TACTICUS. 90 (5) / 180 (10) pts.
 
 **Armas:** Chainsword (A4, F5, FP -1) y Heavy Bolt Pistol. El sargento puede llevar Power Fist o Power Weapon, y 1 de cada 5 una pistola de plasma.
 
@@ -301,7 +301,7 @@ Pueden liderarla Calgar y otros. **Wardens no** pueden unirse.
 ### Intercessor Squad
 URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Intercessor-Squad
 
-**Perfil:** M 6" · R 5 · Sv 3+ · H 2 · L 6+ · OC 2. **BATTLELINE**, TACTICUS. 85 (5) / 170 (10) pts.
+**Perfil:** M 6" · R 5 · Sv 3+ · H 2 · L 6+ · OC 2. **BATTLELINE**, TACTICUS. 80 (5) / 150 (10) pts.
 
 **Armas:** Bolt Rifle con dos perfiles: Focused (A1, F6, D2) o Saturation (A2, F5, D1, Assault). Por cada 5 modelos, uno puede llevar un lanzagranadas.
 
@@ -311,6 +311,45 @@ URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Intercessor-Squad
   - Estar trabada o en shock **no le impide empezar una acción**.
   - Empezar una acción **no le impide disparar** ese turno.
 - Pueden liderarla Calgar, Titus y otros. **Support:** Wardens of Ultramar.
+
+---
+
+## 15. Fichas añadidas el 2026-12-29 (Wahapedia, datos del 2026-12-28)
+
+### Roboute Guilliman · 430 pts
+**Perfil:** M 8" · R 10 · Sv 2+ · H 16 · OC 4 · **Invulnerable 4+** · **Feel No Pain 5+**. MONSTER, CHARACTER, EPIC HERO, MOBILE. No es infantería y no lidera ninguna unidad.
+**Armas:** Hand of Dominion a 36" (A4, F6, FP -2, D2, Rapid Fire 2, Sustained Hits 1). En combate se elige: Emperor's Sword (A10, F10, FP -3, D2, Devastating Wounds, Cleave 2) o Hand of Dominion (A7, F14, FP -4, D4, Lethal Hits).
+- **Codex Adept:** tiene las tres doctrinas activas.
+- **Primarch of the XIII (aura 6"):** las unidades propias repiten los 1 para impactar y para herir.
+- **Author of the Codex:** en tu Movimiento, da una doctrina **adicional** a una unidad visible a 12", hasta tu siguiente fase de Mando.
+- **Leader of Astartes:** tiene Lone Operative mientras esté a 3" de una INFANTRY propia.
+- **Transhuman Strategist:** +1 PM por ronda como señor de la guerra.
+- **Supreme Commander:** si está en el ejército, tiene que ser el señor de la guerra.
+
+### Company Heroes (Héroes de la Compañía) · 135 pts, la segunda 155
+**Perfil:** 4 modelos · M 6" · R 5 · Sv 3+ · H 4 · OC 2 · sin invulnerable. INFANTRY, TACTICUS, ANCIENT.
+- **Command Squad:** -1 a las tiradas para herirlos.
+- **Raise the Banner:** al final de tu Movimiento, el objetivo que controlan queda asegurado.
+- Los puede liderar Calgar.
+
+### Deathwatch Terminator Squad (Exterminadores de la Deathwatch) · 190 (5) / 400 (10) pts
+Extras: cañón de plasma, Cyclone o escudo tormenta 10 cada uno; puño sierra 5. En Ultramarines, solo como aliados con Deathwatch Support.
+**Perfil:** M 5" · R 6 · Sv 2+ · H 3 · OC 1 · **Invulnerable 4+** · Deep Strike. INFANTRY, TERMINATOR, KILL TEAM.
+**Cañón de plasma:** 36", A3, Blast 1. Estándar FP -2, D2; sobrecargado FP -3, D3, Hazardous. ⚠️ La F no coincide: Wahapedia da 7/8 y Furriel (BSData) 9/10. **Mira la app.**
+- **Terminatus Assault:** repite las cargas. Tras cargar, cada enemigo trabado hace battle-shock, con -1 si no es IMPERIUM ni CHAOS.
+- **Teleport Homer:** ficha que pones al empezar la batalla. Rapid Ingress cuesta 1 PM menos si entran a 3" de ella y a más de 8" del enemigo.
+
+### Impulsor · 90 pts
+**Perfil:** M 12" · R 9 · Sv 3+ · H 11 · OC 2. VEHICLE, DEDICATED TRANSPORT. La cúpula escudo da invulnerable 5+.
+**Transporte:** 7 plazas; GRAVIS ocupa 2; no lleva TERMINATOR ni JUMP PACK. Tiene que empezar con una unidad dentro.
+- **Firing Deck 7:** hasta 7 modelos embarcados prestan un arma cada uno al Impulsor. Esa unidad ya no dispara ese turno, y las habilidades de «los ataques de esta unidad» no se aplican (p. ej. los Erradicadores pierden la repetición del daño ⚠️ lectura del texto).
+- **Rapid Disembarkation:** tras avanzar, los embarcados pueden hacer un *shock disembark*.
+
+### Storm Speeder Thunderstrike · 155 pts, desde el tercero 170
+**Perfil:** M 14" · R 9 · Sv 3+ · H 11 · OC 3 · Deep Strike. VEHICLE, FLY.
+**Armas:** lanzamisiles 48" y las-talon 36" (cada uno A2, F10, FP -3, D D3+3), cohetes 24" (A6, F6, FP -1, D2, Anti-Fly 2+).
+- **Thunderstrike:** +1 para herir a distancia a monstruos y vehículos.
+- **Shattered Defences:** tras disparar, un monstruo o vehículo impactado sufre +1 FP de tus demás ataques **a distancia**.
 
 ---
 

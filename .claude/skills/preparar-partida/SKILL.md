@@ -10,7 +10,7 @@ Objetivo: que el jugador llegue a la mesa sabiendo **cómo va a puntuar**, **qu�
 Lee antes: el **plan de batalla** de su lista en `listas/` (parte de ahí y adáptalo a este rival y esta mesa; no lo rehagas desde cero), `conocimiento/misiones/primarias.md`, `secundarias.md`, `mesas-y-despliegues.md`, y `conocimiento/macro.md` / `micro.md` para justificar las decisiones.
 
 ## 1. Recoger datos (pregunta solo lo que falte, en un único mensaje)
-- Su lista: fichero en `listas/`, lista de Furriel (`my_lists` → `get_my_list`) o texto pegado.
+- Su lista: la **vigente** según `listas/README.md` (confirma en una línea que juega esa), otro fichero de `listas/`, lista de Furriel (`my_lists` → `get_my_list`) o texto pegado.
 - Rival: facción, y su lista si la conoce. Mira si hay ficha en `conocimiento/rivales/`.
 - Tamaño de partida y si es amistosa o torneo (en torneo la disposición suele fijarse al entregar la lista).
 - Destacamentos del rival si los sabe → qué Force Dispositions tiene disponibles (`get_detachment` / `faction_overview` filtrado).
@@ -43,5 +43,7 @@ Escríbela en `diario/partidas/AAAA-MM-DD-<faccion-rival>-plan.md` (fecha absolu
 - Roles de unidades, 3-4 estratagemas (nombre · PM · fase · cuándo), y la regla de ejército de cada ronda si su facción tiene (p. ej. doctrinas).
 - Amenazas rivales con su alcance.
 - Los 2 puntos del **foco actual** de `progreso.md` como recordatorio ("este turno: ¿qué me da puntos?").
+
+Antes de entregarla, comprueba que cada unidad y estratagema de la chuleta está en la lista **que juega hoy**, no en una anterior, y que las doctrinas caben en su límite de usos.
 
 Termina diciendo que después de jugar use `/analizar-partida`.

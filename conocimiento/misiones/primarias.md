@@ -398,5 +398,6 @@ Ejemplo completo con una lista de Ultramarines (Take and Hold / Purge the Foe): 
   - **Purgar y asegurar, Fuerza imparable, Ira del destructor:** el bono de objetivo nuevo y el de "maté más de las que perdí" empiezan en la **ronda 2**.
   - **Ronda 5:** en las 25, lo que se cobra al final de la fase de Mando pasa al **final de tu turno**.
 - **Al momento (no al final del turno):** minar una zona (Trampa mortal), vigilar (Vigilar al enemigo) y saquear (secundaria Saquear). Aunque maten después a esa unidad, los PV están ganados.
+- **Comprobado con Furriel el 2026-12-29:** las 5 cartas de Take and Hold coinciden salvo *Adquisición decidida*: Furriel aún muestra la versión anterior a diciembre de 2026. Vale la de esta ficha.
 - **Asignación casilla a casilla de la matriz:** viene de Furriel (`mission_matchup`).
 - **Tope de 15 por ronda:** según el FAQ, los PV de final de batalla no cuentan para él.

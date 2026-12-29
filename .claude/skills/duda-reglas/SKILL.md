@@ -5,8 +5,12 @@ description: Resuelve una duda de reglas de Warhammer 40k (11ª edición) sin in
 
 # Duda de reglas
 
-## 1. Primero lo que ya está verificado
-Busca en `conocimiento/reglas-aprendidas.md`. Si está, responde con eso y su fuente.
+## 1. Primero lo que ya está en el proyecto
+Busca con `grep` en este orden y responde con lo que encuentres y su fuente:
+1. `conocimiento/reglas-aprendidas.md` (confirmado por el jugador: manda sobre lo demás).
+2. `conocimiento/reglas-basicas-11ed.md` (fases, cargas, transportes, objetivos, estratagemas de reglamento).
+3. `conocimiento/reglas-11ed-<faccion>.md`, `unidades-<faccion>.md` y `combos-<faccion>.md`.
+4. `conocimiento/misiones/` si es de puntuación.
 
 ## 2. Lo que Furriel puede confirmar
 - Perfiles, habilidades (nombres), armas, palabras clave, quién puede liderar a quién → `get_unit` / `search_units`.
@@ -15,10 +19,11 @@ Busca en `conocimiento/reglas-aprendidas.md`. Si está, responde con eso y su fu
 - Puntos, mejoras y legalidad de lista → `faction_overview` (filtrado), `validate_list`.
 
 ## 3. El texto exacto de la regla
-Furriel no da el texto de reglas. Entonces:
-- Explica cómo **suele** funcionar y márcalo claramente: "⚠️ de memoria, puede haber cambiado en 11ª".
-- Dale el enlace de la ficha o facción en Furriel (las respuestas traen `url`) o dile dónde mirarlo en el libro/Wahapedia.
-- Si es una interacción dudosa, dile cómo resolverla en mesa: hablarlo con el rival antes de la partida, o preguntar al árbitro en torneo.
+Furriel no da el texto de reglas. Si no está en el proyecto, **léelo en Wahapedia 11ª** (`https://wahapedia.ru/wh40k11ed/`), comprueba que la URL lleva `wh40k11ed` y cita el enlace. Después añádelo al fichero de `conocimiento/` que toque.
+- Solo si no puedes leerlo: dilo, pide una captura de la app o del libro y, si explicas algo, márcalo "⚠️ de memoria, puede haber cambiado en 11ª".
+- Lee la frase completa: quién, cuándo, a qué distancia y qué excluye (palabras clave). La mayoría de los errores salen de saltarse una de esas cuatro.
+- Si es una interacción dudosa, da tu lectura marcada ⚠️ y dile cómo resolverla en mesa: hablarlo con el rival antes de la partida, o preguntar al árbitro en torneo.
+- **En plena partida:** primero la respuesta en una o dos frases; el porqué, después.
 
 ## 4. Enseñar, no solo responder
 - Sitúa la regla en la **secuencia del turno** (fase y paso) y en un ejemplo con unidades de su ejército.

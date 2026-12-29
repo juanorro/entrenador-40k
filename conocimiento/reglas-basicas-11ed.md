@@ -137,7 +137,7 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([18], [20], [24.09
 | **De combate** | En los demás casos | 6" | Cada modelo hace una tirada de peligro. Puede quedar trabado con los enemigos que estén trabados con el transporte. La unidad queda en **battle-shock** y **no puede cargar** |
 | **De emergencia** | El transporte es destruido | 6" | Tirada de peligro por modelo. Se colocan lo más cerca posible, mejor sin quedar trabados. El modelo que no quepa se destruye. La unidad queda en battle-shock y no puede cargar |
 
-- **Assault Disembark y Shock Disembark** (3"): existen [18.06], [18.07], pero no encontré qué regla los permite. → SIN VERIFICAR (seguramente lo da la ficha de la unidad).
+- **Assault Disembark y Shock Disembark** (3"): [18.06], [18.07]: los da la ficha del transporte. Ejemplos: Assault Ramp (Land Raider) y Rapid Disembarkation (Impulsor, tras avanzar). Lee esa ficha y las reglas 18.06-18.07 para lo que se puede hacer después.
 - **Disparar tras un desembarco rápido:** el texto no lo prohíbe y el disparo normal solo exige no estar trabado y no haber avanzado. → Interpretación, SIN VERIFICAR con una FAQ.
 - **Firing Deck X [24.14]:** hasta X modelos embarcados prestan un arma cada uno al transporte. Esas unidades ya no pueden disparar ese turno.
 
@@ -317,7 +317,7 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([08.02.01], [15])
 
 - **Ganancia:** en **cada** fase de Mando (la tuya y la del rival), los dos jugadores ganan 1 PM. Eso hace **2 PM por ronda** para cada uno.
 - **PM extra por el señor de la guerra:** desde diciembre de 2026 todas las facciones tienen personajes que dan +1 PM por ronda si son el señor de la guerra y siguen vivos (Strategic Commander; en Marines, Estratega transhumano). Cuenta con que el rival tenga 3 PM por ronda. Fuente: https://www.tabletopbattles.com/40k-the-december-2026-balance-update-overview
-- **Límite de PM extra por ronda:** no lo encontré en 11ª. → **SIN VERIFICAR.**
+- **Límite de PM extra por ronda:** en torneo, **1 PM extra por ronda** (Event Companion, ver `misiones/secundarias.md` §4). En el reglamento básico no lo encontré.
 - **Reglas de uso [15.01]:**
   - Cada estratagema se puede usar **una sola vez por fase**, aunque varias veces en la partida.
   - Una unidad no puede recibir **más de una estratagema por fase**, salvo que se diga otra cosa.
@@ -388,10 +388,8 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([10.06], [17], [24
 
 - **Tirada de salvación:** quién la tira (defensor o atacante con las "fast rolls") y el umbral exacto (si es ≥ Sv tras el AP y si el AP afecta a la invulnerable). La extracción de Wahapedia era contradictoria. **Es prioritario confirmarlo en el PDF.**
 - **Tabla de herir y "6 natural = herida crítica":** solo está confirmada por una web secundaria.
-- **Límite de PM extra por ronda** (en 10ª era +1): no aparece en 11ª.
 - **Regla de coherencia según el número de modelos:** no encontré ninguna en 11ª, solo las distancias de 2" y 9".
-- **Assault Disembark y Shock Disembark:** qué los permite.
 - **Disparar tras un desembarco rápido:** no está prohibido en el texto, pero no hay FAQ que lo confirme.
 - **Quién puede luchar más allá de "el objetivo tiene que estar trabado con el modelo":** no encontré nada como en 10ª ("a través de un amigo en contacto de peana").
-- **Tamaños de partida, regla de 3 y señor de la guerra** (Muster Armies [25]): no los revisé.
+- **Muster Armies [25]:** revisado el límite de copias [25.04]: 3 por ficha, 6 si es BATTLELINE o DEDICATED TRANSPORT, 1 si es EPIC HERO. El resto de la sección no lo revisé.
 - **Quién juega primero:** lo fija la misión, pero no revisé el pack de misiones.
