@@ -17,6 +17,10 @@ Comprobados con el texto de las fichas, destacamentos y estratagemas de Wahapedi
 | **Quietos en el objetivo** | Pesados que no se mueven ([Heavy]) + Biologis | Rondas 2-5 | +1 a impactar encima de los impactos letales |
 | **Objetivo pegajoso gratis** | Anciano Victrix con estandarte | Final de tu Movimiento | El objetivo que controlan queda asegurado sin gastar PM y Calgar puede irse |
 | **Cazatanques** | Gladiator Lancer + Ironstorm + *Headhunter Doctrine* | Tu Disparo | Dos repeticiones para impactar y dos para herir: cubren sus dos disparos láser |
+| **Plasma de Guilliman** | Doctrina Devastadora en el ejército + Guilliman da la Táctica a unos Exterminadores de la Deathwatch (3 cañones de plasma) | Tu Movimiento y Disparo | Impactos sostenidos y letales, y repetir los 1 a 6". De 5 a 11 heridas contra R12 y salvación 3+; de 12 a 21 contra marines |
+| **Guilliman protegido** | Guilliman a 3" de infantería propia | Siempre | Lone Operative |
+| **Casa asegurada** | Héroes de la Compañía en tu casa al final de tu Movimiento | Ronda 1 | Queda asegurada sin PM y la unidad puede irse |
+| **Abrir blindaje** | Storm Speeder Thunderstrike dispara primero | Tu Disparo | +1 FP a tus demás disparos contra ese monstruo o vehículo |
 
 ## Lo que se pisa o no funciona
 | Idea | Por qué no |
@@ -27,6 +31,7 @@ Comprobados con el texto de las fichas, destacamentos y estratagemas de Wahapedi
 | Kaius en el Land Raider con Calgar, 6 Victrix y 3 Erradicadores | Es Support y puede unirse, pero ya van 14 de 14 plazas |
 | *Redoubtable Machine Spirit* en un Land Raider contra FP-3 | La invulnerable 5+ es la misma salvación que ya le queda con 2+ |
 | *Headhunter Doctrine* en el Land Speeder | Excluye a las unidades que vuelan |
+| Calgar en un Impulsor | Es Exterminador y el Impulsor no los lleva |
 | Master Tactician con Calgar embarcado | Desde dentro no está en el campo de batalla |
 | Furious Assault contra monstruos o vehículos | Los impactos sostenidos los excluyen |
 
