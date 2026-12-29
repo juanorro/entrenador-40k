@@ -43,13 +43,15 @@ Las traducciones que compruebes de la facción del jugador apúntalas en **su** 
 Cita las fuentes (Munitorum Field Manual, BSData).
 
 ## 2b. Puerta de misión y combos (obligatoria antes de enseñar una lista o un cambio)
-No enseñes una lista, ni un cambio de una sola unidad, sin pasar estos seis puntos. Si un punto no se ha podido comprobar, dilo.
+No enseñes una lista, ni un cambio de una sola unidad, sin pasar estos ocho puntos. Si un punto no se ha podido comprobar, dilo.
 1. **Misión primero.** Lee `conocimiento/misiones/primarias.md` y mira las **cinco** primarias de su disposición. Para cada una: qué paga, **cuándo** se cobra y qué unidad lo consigue. Si se cobra al final de tu fase de Mando, cuenta lo que **aguanta** el turno rival, no lo que llega.
 2. **Lee la habilidad real de cada unidad** (ficha en `conocimiento/` o Wahapedia 11ª), y las reglas, mejoras y estratagemas de sus destacamentos. No valores una unidad solo por puntos, heridas o CO.
 3. **Tabla de combos:** combo · piezas · fase y orden · qué se gana (con número) · verificado o ⚠️. Mira siempre: personaje + escuadra, doctrina o regla de ejército + estratagema, transporte + carga, mejora + unidad, y quién marca objetivos para otros.
 4. **Lo que se pisa:** reglas repetidas en la misma unidad, repeticiones que no suman, bonos que excluyen a su objetivo habitual y estratagemas que compiten por los mismos PM.
 5. **Que se pueda hacer:** quién puede unirse a quién (Leader y Support), plazas del transporte, límite de copias (3; 6 en línea de batalla y transporte asignado), mejoras permitidas y exclusiones por palabra clave.
 6. **Compara lo que entra con lo que sale** en las cinco primarias, en combos, aguante, antitanque y velocidad. Di también qué se pierde.
+7. **Cada unidad se gana su sitio.** Tabla unidad · puntos · qué pierdes si la quitas, con número. Si un combo aporta menos de lo que cuesta, fuera: que funcione no basta. Si una unidad se repite 3 veces, justifica la tercera frente a otra cosa del mismo precio.
+8. **Una sola lista.** Entrega una recomendación cerrada, no dos opciones para que elija el jugador.
 
 Cuentas cortas con los perfiles. Nada de simulaciones largas salvo que el jugador las pida. Los combos comprobados se guardan en `conocimiento/combos-<faccion>.md`: léelo antes y amplíalo después.
 

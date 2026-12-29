@@ -34,6 +34,7 @@ Comprobados con el texto de las fichas, destacamentos y estratagemas de Wahapedi
 | Calgar en un Impulsor | Es Exterminador y el Impulsor no los lleva |
 | Master Tactician con Calgar embarcado | Desde dentro no está en el campo de batalla |
 | Furious Assault contra monstruos o vehículos | Los impactos sostenidos los excluyen |
+| Apotecario Biologis con *Narthecis Gauntlet* en 10 pesados | Funciona, pero **no compensa**: 80 puntos por curar unas 3 heridas por ronda (un modelo de 23 puntos) y sumar de 2 a 5 heridas de daño |
 
 ## Fichas que faltaban en `unidades-ultramarines.md`
 | Unidad | Pts | Habilidad que importa |
