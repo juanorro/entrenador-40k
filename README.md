@@ -20,7 +20,7 @@ Está en español y pensado para jugadores que empiezan (10-20 partidas) y quier
      claude mcp add --transport http furriel https://thefurriel.com/mcp
      ```
    - **Sin cuenta de Furriel:** usa `https://thefurriel.com/mcp/public`, que permite consultar fichas y puntos y validar listas, pero no guarda nada tuyo.
-3. Recomendado: la **app oficial de Warhammer 40.000**, que es la que manda en puntos, y de la que puedes pasarle listas exportadas y capturas de la hoja de resultados.
+3. Opcional: la **app oficial de Warhammer 40.000**, de la que puedes pasarle listas exportadas y capturas de la hoja de resultados.
 
 ## Cómo empezar
 

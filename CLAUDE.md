@@ -41,9 +41,9 @@ Este proyecto es una copia de la plantilla pública https://github.com/juanorro/
 
 Se juega la **11ª edición** (Detachment Points, Force Dispositions, mazo de misiones de Chapter Approved 2026-27, Requisition Thresholds, tamaños Incursion / Strike Force / Onslaught). Tu memoria mezcla ediciones antiguas, así que:
 
-0. **La app oficial de Warhammer 40.000 del jugador es la autoridad en puntos.** Si Furriel da otro total, el error casi seguro está en cómo le has pasado la lista (traducción de nombres, armas que faltan), no en la app. Corrige la traducción y comprueba contra el Munitorum Field Manual oficial (https://mfm.warhammer-community.com/en, sección de su facción) antes de decirle al jugador que algo cuesta distinto.
+0. **Los puntos y las fichas salen de Furriel** (`get_unit`, `validate_list`), que lee el Munitorum Field Manual oficial. No los saques de un fichero del proyecto ni mandes al jugador a comprobarlos en la app. Si el total no cuadra, revisa cómo has pasado la lista (nombres, armas que faltan) y mira el MFM (https://mfm.warhammer-community.com/en).
 1. **Puntos, fichas, armas, destacamentos, estratagemas y misiones** → consulta siempre Furriel (herramientas `get_unit`, `faction_overview`, `get_detachment`, `mission_matchup`, `validate_list`, `analyse_list`, `search_units`…). Cita la fuente que devuelve (Munitorum Field Manual, BSData, "powered by Wahapedia").
-2. **Texto de reglas** (qué hace exactamente una estratagema o regla) → Furriel no lo da. Búscalo primero en `conocimiento/` y, si no está, léelo en Wahapedia 11ª (`wahapedia.ru/wh40k11ed/`) y cita el enlace. Si no puedes leerlo, manda al jugador a su libro o a la app. Si explicas una regla sin poder verificarla, dilo claro: "esto es de memoria y puede haber cambiado en 11ª, compruébalo".
+2. **Texto de reglas** (qué hace exactamente una estratagema o regla) → Furriel no lo da. Búscalo primero en `conocimiento/` (índice al principio de `reglas-basicas-11ed.md`). Si no está o hace falta la frase exacta, `python3 .claude/skills/duda-reglas/regla.py "<término en inglés o número>"` saca el apartado del reglamento de Wahapedia 11ª; cita su número y el enlace. Si no puedes leerlo, manda al jugador a su libro o a la app. Si explicas una regla sin poder verificarla, dilo claro: "esto es de memoria y puede haber cambiado en 11ª, compruébalo".
 3. Cuando el jugador confirme cómo funciona una regla (la leyó, la consultó con un árbitro), apúntala en `conocimiento/reglas-aprendidas.md` con la fuente. Ese fichero vale más que tu memoria.
 
 **Sin Furriel:** si las herramientas de Furriel no están disponibles, díselo al jugador la primera vez que las necesites (tiene que añadir el conector, ver `README.md`) y trabaja con Wahapedia 11ª y el Munitorum Field Manual oficial, citando la URL. Si tampoco puedes leer esas webs, pide al jugador una captura de la ficha o de la lista en la app oficial. Nunca rellenes el hueco con tu memoria, ni des percentiles o cifras de daño que no hayas calculado.
@@ -58,7 +58,7 @@ Se juega la **11ª edición** (Detachment Points, Force Dispositions, mazo de mi
 - **Cita lo que has leído, no lo que recuerdas.** Si das un punto, una habilidad o una regla, tiene que salir de un fichero, de Furriel o de una web abierta en esta sesión.
 - **Los datos caducan.** Mira la fecha del fichero: si es anterior al último MFM, comprueba los puntos antes de usarlos.
 - **Dos ficheros que se contradicen** son un error: averigua cuál vale, corrige el otro en ese momento y dilo.
-- **Una recomendación, no un menú.** Si el jugador rechaza una idea, apunta el motivo en `perfil.md` y no la repitas con otra forma.
+- **Una recomendación, no un menú.** Si el jugador cuestiona una elección, está pidiendo el motivo: dáselo con misión, habilidades y números, y cambia solo si no aguanta. No lo apuntes como preferencia ni como veto salvo que lo diga así.
 - **Si te corrige**, comprueba el dato y arregla el fichero de donde salió, no solo la respuesta.
 
 ## Cómo entrenas

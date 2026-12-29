@@ -1,9 +1,33 @@
 # Reglas básicas de Warhammer 40.000, 11ª edición (micro y macro)
 
-> Investigado el 2026-11-25. Resumen con palabras propias, no es el texto oficial.
+> Investigado el 2026-11-25 y revisado el 2026-12-29 con el reglamento completo. Resumen con palabras propias, no es el texto oficial.
 > Fuente principal: Wahapedia, Core Rules 11ª: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ (los números entre corchetes, como [09.06], son las secciones de esa página).
 > Complementos: artículos #New40k de Warhammer Community (2026). Lo que solo sale en webs secundarias va marcado como tal.
 > **SIN VERIFICAR** = no lo encontré en una página de 11ª, o la extracción era ambigua. Antes de enseñarlo como regla, confírmalo con el reglamento o la app.
+
+## Dónde está cada regla
+
+Texto completo, con sus FAQ: `python3 .claude/skills/duda-reglas/regla.py <número o término en inglés>`.
+
+| Tema | Aquí | Reglamento |
+|---|---|---|
+| Turno, fases y PM | §1, §10 | [07], [08] |
+| Coherencia, medir, zona de amenaza | §2 | [01.04], [03] |
+| Movimiento, avanzar, retroceder | §3 | [09] |
+| Reservas y Deep Strike | §4 | [20], [24.09] |
+| Transportes y desembarcos | §4 | [18] |
+| Atacar: impactar, herir, salvar, daño | §5 | [04], [05], [06] |
+| Terreno, cobertura, Hidden | §5 | [13] |
+| Palabras clave de armas | §5 | [24] |
+| Carga | §6 | [11] |
+| Combate | §7 | [12] |
+| Objetivos y acciones | §8 | [14], [16] |
+| Battle-shock | §9 | [01.07], [08.03] |
+| Estratagemas | §10 | [15] |
+| Personajes y unidades unidas | §11 | [19] |
+| Montar el ejército, mejoras | «Montar el ejército» | [25] |
+| Misiones y despliegue | `misiones/` | https://wahapedia.ru/wh40k11ed/the-rules/mission-deck-2026-27/ |
+| Casos raros y definiciones | — | https://wahapedia.ru/wh40k11ed/the-rules/rules-appendix/ |
 
 ## Chuleta de cifras clave
 
@@ -53,7 +77,7 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([03.03], [03.04], 
 
 - **Coherencia:** cada modelo tiene que estar a 2" en horizontal (5" en vertical) de al menos otro modelo de su unidad **y** a 9" en horizontal (5" en vertical) de todos los demás. La unidad debe formar un único grupo continuo. Se comprueba al desplegar y al final de cada movimiento.
 - **Si se pierde la coherencia:** en el Final de turno se retiran modelos de uno en uno hasta recuperarla. Cuentan como destruidos, pero no activan reglas de "al ser destruido". Una FAQ dice que sí cuentan para las misiones.
-- **Número de modelos:** la página de 11ª **no** da ninguna regla especial según el tamaño de la unidad (como "2 modelos de distancia si hay 7 o más"). Solo dan las distancias de 2" y 9". → La ausencia de esa regla está SIN VERIFICAR del todo.
+- **Número de modelos:** la regla es la misma para todas las unidades, sin excepciones por tamaño [03.03].
 - **Medir:** en pulgadas, desde y hasta la parte más cercana de la **peana**, salvo que una regla diga otra cosa.
 - **Modelos sin peana (palabra clave FRAME):** se mide a su punto más cercano. Al moverlos se pueden girar sobre su eje central [17.02].
 - **Zona de amenaza (engagement range): 2" en horizontal y 5" en vertical.** Si un modelo tuyo está dentro de la zona de amenaza de un enemigo, las dos unidades están **trabadas** (engaged). Pasar por la zona de amenaza enemiga durante un movimiento **no** traba a la unidad (FAQ).
@@ -138,7 +162,7 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([18], [20], [24.09
 | **De emergencia** | El transporte es destruido | 6" | Tirada de peligro por modelo. Se colocan lo más cerca posible, mejor sin quedar trabados. El modelo que no quepa se destruye. La unidad queda en battle-shock y no puede cargar |
 
 - **Assault Disembark y Shock Disembark** (3"): [18.06], [18.07]: los da la ficha del transporte. Ejemplos: Assault Ramp (Land Raider) y Rapid Disembarkation (Impulsor, tras avanzar). Lee esa ficha y las reglas 18.06-18.07 para lo que se puede hacer después.
-- **Disparar tras un desembarco rápido:** el texto no lo prohíbe y el disparo normal solo exige no estar trabado y no haber avanzado. → Interpretación, SIN VERIFICAR con una FAQ.
+- **Disparar tras un desembarco rápido:** sí. Solo prohíbe declarar cargas [18.04], y el disparo normal pide no estar trabado y no haber avanzado [10.04].
 - **Firing Deck X [24.14]:** hasta X modelos embarcados prestan un arma cada uno al transporte. Esas unidades ya no pueden disparar ese turno.
 
 ## 5. Disparo
@@ -192,8 +216,8 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([04], [05], [06], 
   - Un CHARACTER herido va antes que uno sin heridas.
 - **Las salvaciones se tiran todas juntas** y se resuelven **de la tirada más baja a la más alta** contra el grupo que toque. Si se destruye todo el objetivo, los ataques que sobran se pierden.
 - **Heridas mortales [06.02]:** las asigna el dueño, de una en una, en este orden: no-CHARACTER herido → otro no-CHARACTER → CHARACTER herido → CHARACTER. El daño normal se resuelve antes que las mortales.
-- **Tabla de herir** (S ≥ 2T: 2+; S > T: 3+; S = T: 4+; S < T: 5+; S ≤ T/2: 6+) y **6 natural = herida crítica**: solo la encontré en una web secundaria (warhammerguild). La extracción de Wahapedia lo confirma de forma parcial (F4 contra R3 necesita 3+). → SIN VERIFICAR del todo.
-- **Quién tira las salvaciones y si se pasan con ≥ Sv tras aplicar el AP:** la extracción de Wahapedia era contradictoria. Una web secundaria dice "se pasa con ≥ Sv tras el AP y el AP no afecta a la invulnerable". Otra (Frontline) dice que el atacante tira y reparte los resultados. → **SIN VERIFICAR.** Hay que leerlo en el PDF oficial antes de enseñarlo.
+- **Tabla de herir [05.02]:** F ≥ 2×R: 2+ · F > R: 3+ · F = R: 4+ · F < R: 5+ · F ≤ R/2: 6+. Un 1 natural falla siempre y un 6 natural es **herida crítica**.
+- **Salvar [05.03], [05.04]:** tira **el defensor**, un dado por ataque que hiere. Un 1 natural siempre recibe el daño. Se salva si el dado iguala o supera la invulnerable (el FP no le afecta) o si, tras restar el FP, iguala o supera la Sv. Ejemplo: Sv 3+ contra FP -1 necesita un 4.
 
 **Palabras clave de armas y habilidades [24]**
 
@@ -239,7 +263,7 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([11], [15.08], [15
 - **Disparo defensivo, Fire Overwatch (1 PM):** **solo al final de la fase de Movimiento del rival**. Ya no se hace durante la fase de Carga.
   - Una unidad amiga no trabada y no TITANIC hace un **snap shooting**.
   - Snap shooting: un único objetivo visible a **24"** o menos. **Solo impacta con un 6 natural**, sin tener en cuenta BS ni modificadores; esos impactos no son críticos y no se repiten.
-  - Según una web secundaria, [TORRENT] sigue impactando automáticamente.
+  - ⚠️ Con [TORRENT] el texto no aclara si impacta solo o necesita el 6 (ver «Huecos» al final).
 - **Heroic Intervention (1 PM):** al final de la fase de Carga del rival, una unidad tuya no trabada que esté a 12" o menos de algún enemigo hace una carga. Los VEHICLE solo pueden si son CHARACTER o WALKER. Antes de tirar se elige una modalidad:
   - **Leap to Defend** (sin coste extra): solo contra unidades que han cargado en esa fase.
   - **Into the Fray** (+1 PM): contra cualquier enemigo a 6" o menos, pero la tirada de carga se limita a un máximo de 6.
@@ -260,7 +284,7 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([04], [12], [15.03
 - **Quién lucha:** las unidades trabadas (o que lo estaban al empezar el paso) y las que han cargado. Es obligatorio luchar; el pile-in y la consolidación son opcionales.
   - Cada modelo elige un arma de combate, y **cada objetivo tiene que estar trabado con ese modelo**, es decir, a 2" o menos.
   - Un modelo no puede elegir más objetivos que ataques (A) tiene. Si reparte, al menos 1 ataque a cada objetivo.
-  - No encontré una regla de "luchar a través de un amigo en contacto de peana". Con 2" de zona de amenaza parece innecesaria. → SIN VERIFICAR que no exista.
+  - No hay regla para luchar a través de un amigo: solo pega el modelo que está a 2" del objetivo [04.02].
 - **Orden de combate [12.04]:**
   1. Primero las unidades con **Fights First** (todas las que han cargado lo tienen), alternando y empezando por el jugador activo.
   2. Después el resto, alternando y empezando por el jugador al que le toque.
@@ -367,6 +391,20 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([10.06], [17], [24
 
 ---
 
+## Montar el ejército [25]
+
+| Tamaño | Puntos | DP | Mejoras | Copias por ficha |
+|---|---|---|---|---|
+| Incursion | 1000 | 2 | 2 | 2 |
+| Strike Force | 2000 | 3 | 4 | 3 |
+
+- BATTLELINE y DEDICATED TRANSPORT: el doble de copias. EPIC HERO: 1 siempre.
+- **Mejoras:** una por unidad (también en unidades unidas) y solo a CHARACTER. Los modelos EPIC HERO no pueden llevarlas. No se repiten.
+- **Upgrade:** es una mejora que también puede ir en unidades que no son CHARACTER. Hasta 3 iguales, que cuentan como una para el límite y se pagan todas.
+- Un EPIC HERO puede unirse a una unidad que tenga una mejora (FAQ).
+- El señor de la guerra es un CHARACTER con la palabra clave de tu facción. Cada unidad Support tiene que ir unida a una guardaespaldas.
+- Un DEDICATED TRANSPORT que empiece sin nadie dentro se destruye [18.01].
+
 ## Cambios importantes respecto a 10ª (solo los que una fuente de 11ª menciona explícitamente)
 
 1. **Zona de amenaza de 1" a 2"** (en vertical sigue en 5"). Ahora se puede atravesar la zona de amenaza enemiga al mover, pero no acabar dentro sin cargar. Fuente: WC, artículo de combate.
@@ -386,10 +424,6 @@ Fuente: https://wahapedia.ru/wh40k11ed/the-rules/core-rules/ ([10.06], [17], [24
 
 ## Huecos SIN VERIFICAR
 
-- **Tirada de salvación:** quién la tira (defensor o atacante con las "fast rolls") y el umbral exacto (si es ≥ Sv tras el AP y si el AP afecta a la invulnerable). La extracción de Wahapedia era contradictoria. **Es prioritario confirmarlo en el PDF.**
-- **Tabla de herir y "6 natural = herida crítica":** solo está confirmada por una web secundaria.
-- **Regla de coherencia según el número de modelos:** no encontré ninguna en 11ª, solo las distancias de 2" y 9".
-- **Disparar tras un desembarco rápido:** no está prohibido en el texto, pero no hay FAQ que lo confirme.
-- **Quién puede luchar más allá de "el objetivo tiene que estar trabado con el modelo":** no encontré nada como en 10ª ("a través de un amigo en contacto de peana").
-- **Muster Armies [25]:** revisado el límite de copias [25.04]: 3 por ficha, 6 si es BATTLELINE o DEDICATED TRANSPORT, 1 si es EPIC HERO. El resto de la sección no lo revisé.
-- **Quién juega primero:** lo fija la misión, pero no revisé el pack de misiones.
+Revisado el 2026-12-29 con el reglamento completo de Wahapedia. Quedan:
+- **[TORRENT] en Fire Overwatch:** [24.37] dice que impacta automáticamente y [15.09] que en snap shooting solo se impacta con un 6. No hay FAQ que diga cuál gana. Háblalo con el rival antes de empezar.
+- **Mejoras en unidades con algún modelo EPIC HERO** (p. ej. un Upgrade en las Victrix): [25.04] prohíbe darlas a modelos EPIC HERO y no aclara qué pasa con la unidad.

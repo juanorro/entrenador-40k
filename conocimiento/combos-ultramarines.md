@@ -7,7 +7,7 @@ Comprobados con el texto de las fichas, destacamentos y estratagemas de Wahapedi
 |---|---|---|---|
 | **Martillo de Calgar** | Calgar + 6 Victrix + *Gene-wrought Might* (Assault Brethren, 1 PM) | Tu Combate, tras cargar | Calgar tiene siempre la doctrina de Asalto, así que la estratagema da [Lance] **y** +1 FP. Contra R12 y salvación 3+: de 17 a 32 heridas |
 | **El golpe único** | Lo anterior + estandarte de Macragge (+1 A y +1 F, una vez por batalla) | El turno que decide la partida | De 32 a 42 heridas contra R12 y salvación 3+ |
-| **Furia contra infantería** | *Furious Assault* (15) en las Victrix | Siempre que combatan | +20 % contra lo que no sea monstruo o vehículo ⚠️ que alcance también a Calgar |
+| **Furia contra infantería** | *Furious Assault* (15) en las Victrix | Siempre que combatan | +20 % contra lo que no sea monstruo o vehículo. Alcanza también a Calgar mientras viva una Victrix [19.04]. ⚠️ Mejora en unidad con modelos EPIC HERO: ver huecos en `reglas-basicas-11ed.md` |
 | **Entrega** | Land Raider (Assault Ramp) + unidad dentro | Tu Movimiento | El Land Raider hace un movimiento **normal**, la unidad baja y puede cargar. Si el Land Raider avanza, no |
 | **Doctrina prestada** | Calgar (Master Tactician) + Veteranos o Intercesores con retrorreactores a 9" | Tu Movimiento, **después** de bajar a Calgar y **antes** de mover a la otra unidad | Asalto: avanzan y cargan el mismo turno. Además, su *Gene-wrought Might* también da +1 FP |
 | **Ancla** | Intercesores pesados en un objetivo que controlan + Gravis Siege Force + *Armour of Contempt* | Turno del rival | Salvan a 2+ y lo que tenga más F que R hiere con -1. Contra plasma (F8, FP-3) reciben **menos de la mitad** de las heridas que fuera del objetivo |

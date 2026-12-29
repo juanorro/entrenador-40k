@@ -8,7 +8,7 @@ description: Revisa una lista de ejército de Warhammer 40k con Furriel (legalid
 ## 1. Obtener la lista
 Texto pegado, fichero de `listas/` o lista de Furriel (`my_lists` → `get_my_list`). Si quiere montar una desde cero, pregunta qué miniaturas tiene (`my_collection` o `perfil.md`) y el tamaño de partida; **solo propón unidades que tenga o diga que va a comprar**. Excepción: en Tabletop Simulator puede usar cualquier miniatura, así que no limites la lista a su colección.
 
-Antes de proponer nada, lee en `perfil.md` sus **preferencias de lista** y su competición. No vuelvas a proponer lo que ya ha rechazado.
+Antes de proponer nada, lee en `perfil.md` su competición, tamaño y disposición. Si cuestiona una unidad, contesta con el motivo (misión, habilidad, número); no lo conviertas en un veto.
 
 ## 1b. Formato para Furriel
 La app de GW en español exporta nombres que Furriel **no reconoce** (p. ej. "Dreadnought Redentor"). Antes de validar:
@@ -17,7 +17,7 @@ La app de GW en español exporta nombres que Furriel **no reconoce** (p. ej. "Dr
 - Mejoras con `• Enhancements: <nombre inglés>`.
 - **Incluye las armas que cuestan puntos** (p. ej. en Marines: Banner of Macragge +15 en la Victrix, Macro Plasma Incinerator en el Redentor). Si las quitas, el total sale más bajo.
 - **Traduce por la ficha, no por el parecido del nombre.** Comprueba con `get_unit` que el armamento y el número de miniaturas encajan (tamaños de escuadra válidos) antes de dar la traducción por buena.
-- **Si el total no coincide con el de la app, el error es tuyo**: revisa la traducción y compáralo con el MFM oficial (https://mfm.warhammer-community.com/en, sección de su facción).
+- **Los puntos son los de Furriel.** Si no cuadran con tu suma o con la lista exportada, revisa la traducción y las armas que faltan, y compáralo con el MFM (https://mfm.warhammer-community.com/en).
 
 Las traducciones que compruebes de la facción del jugador apúntalas en **su** fichero `conocimiento/unidades-<faccion>.md` (sección «Nombres app GW → Furriel»), no aquí: este fichero se actualiza desde la plantilla. Ejemplos ya verificados de Marines Espaciales:
 
@@ -37,7 +37,7 @@ Las traducciones que compruebes de la facción del jugador apúntalas en **su** 
 - **Que Furriel lea bien la lista no se da por hecho:** compara miniaturas, armas y puntos de cada unidad de su respuesta con los tuyos antes de fiarte del total o de los percentiles.
 
 ## 2. Comprobaciones con Furriel
-**Sin Furriel:** dilo al principio. Los puntos, de la app oficial del jugador o del MFM; las fichas, de Wahapedia 11ª con enlace (si no puedes leer la web, pide una captura de la ficha en la app). **No des percentiles, daño esperado ni CO total que no hayas calculado**: si hace falta, calcula a mano con los perfiles (impactar → herir → salvar → daño) y enseña la cuenta. Salta los pasos que solo existen en Furriel.
+**Sin Furriel:** dilo al principio. Los puntos, del MFM oficial; las fichas, de Wahapedia 11ª con enlace (si no puedes leer la web, pide una captura de la ficha en la app). **No des percentiles, daño esperado ni CO total que no hayas calculado**: si hace falta, calcula a mano con los perfiles (impactar → herir → salvar → daño) y enseña la cuenta. Salta los pasos que solo existen en Furriel.
 
 1. `validate_list`: puntos, Detachment Points, mejoras, señor de la guerra, líderes, transportes, máximos. Explica cada problema en palabras sencillas.
 2. `analyse_list`: daño esperado por tipo de objetivo, heridas totales, Control de Objetivo y percentiles frente a listas de torneo. Traduce: "matas infantería ligera mejor que el 70 % de listas de torneo, pero contra tanques estás en el 15 %: te falta antitanque".
@@ -48,7 +48,7 @@ Cita las fuentes (Munitorum Field Manual, BSData).
 ## 2b. Puerta de misión y combos (obligatoria antes de enseñar una lista o un cambio)
 No enseñes una lista, ni un cambio de una sola unidad, sin pasar estos ocho puntos. Si un punto no se ha podido comprobar, dilo.
 1. **Misión primero.** Lee `conocimiento/misiones/primarias.md` y mira las **cinco** primarias de su disposición. Para cada una: qué paga, **cuándo** se cobra y qué unidad lo consigue. Si se cobra al final de tu fase de Mando, cuenta lo que **aguanta** el turno rival, no lo que llega.
-2. **Lee la habilidad real de cada unidad** (ficha en `conocimiento/` o Wahapedia 11ª), y las reglas, mejoras y estratagemas de sus destacamentos. No valores una unidad solo por puntos, heridas o CO.
+2. **Lee la habilidad real de cada unidad** (perfil y armas con `get_unit`; el texto de la habilidad, en `conocimiento/` o Wahapedia 11ª), y las reglas, mejoras y estratagemas de sus destacamentos. No valores una unidad solo por puntos, heridas o CO.
 3. **Tabla de combos:** combo · piezas · fase y orden · qué se gana (con número) · verificado o ⚠️. Mira siempre: personaje + escuadra, doctrina o regla de ejército + estratagema, transporte + carga, mejora + unidad, y quién marca objetivos para otros.
 4. **Lo que se pisa:** reglas repetidas en la misma unidad, repeticiones que no suman, bonos que excluyen a su objetivo habitual y estratagemas que compiten por los mismos PM.
 5. **Que se pueda hacer:** quién puede unirse a quién (Leader y Support), plazas del transporte, límite de copias (3; 6 en línea de batalla y transporte asignado), mejoras permitidas y exclusiones por palabra clave.

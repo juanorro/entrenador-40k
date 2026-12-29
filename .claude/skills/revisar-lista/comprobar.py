@@ -2,7 +2,7 @@
 """Suma los puntos de una ficha de listas/ y avisa si algo no cuadra.
 
 Uso: python3 comprobar.py listas/<fichero>.md
-No sabe de reglas: solo suma y compara. La legalidad la dan Furriel y la app de GW.
+No sabe de reglas: solo suma y compara. La legalidad la da Furriel (validate_list).
 """
 import re
 import sys

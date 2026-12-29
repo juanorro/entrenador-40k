@@ -19,7 +19,11 @@ Busca con `grep` en este orden y responde con lo que encuentres y su fuente:
 - Puntos, mejoras y legalidad de lista → `faction_overview` (filtrado), `validate_list`.
 
 ## 3. El texto exacto de la regla
-Furriel no da el texto de reglas. Si no está en el proyecto, **léelo en Wahapedia 11ª** (`https://wahapedia.ru/wh40k11ed/`), comprueba que la URL lleva `wh40k11ed` y cita el enlace. Después añádelo al fichero de `conocimiento/` que toque.
+Furriel no da el texto de reglas. Si no está en el proyecto o necesitas la frase exacta, usa el buscador del reglamento:
+
+`python3 .claude/skills/duda-reglas/regla.py "rapid disembark"` (o un número, `18.04`, o `--indice`)
+
+Lee el reglamento, el apéndice y el mazo de misiones de Wahapedia 11ª, con sus FAQ. Cita el número y el enlace. Para fichas y facciones, `https://wahapedia.ru/wh40k11ed/`. Después añádelo al fichero de `conocimiento/` que toque.
 - Solo si no puedes leerlo: dilo, pide una captura de la app o del libro y, si explicas algo, márcalo "⚠️ de memoria, puede haber cambiado en 11ª".
 - Lee la frase completa: quién, cuándo, a qué distancia y qué excluye (palabras clave). La mayoría de los errores salen de saltarse una de esas cuatro.
 - Si es una interacción dudosa, da tu lectura marcada ⚠️ y dile cómo resolverla en mesa: hablarlo con el rival antes de la partida, o preguntar al árbitro en torneo.

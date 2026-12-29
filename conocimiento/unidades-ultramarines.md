@@ -4,7 +4,7 @@
 
 Fuente: Wahapedia 11ª (`/wh40k11ed/`), fichas marcadas "App. Space Marines (11th edition)", consultadas el 2026-11-25. El texto está resumido con mis palabras y las citas son cortas. Lo marcado **SIN VERIFICAR** no aparece en una página de 11ª o es interpretación mía.
 
-Los puntos son orientativos (los de Wahapedia el día de la consulta). Los oficiales los da Furriel / Munitorum Field Manual.
+Aquí solo se guarda **el texto de las habilidades**, que Furriel no da. **Puntos, perfiles y armas: siempre `get_unit` de Furriel**; los que aparezcan abajo son una referencia y pueden haber cambiado.
 
 ---
 
@@ -335,7 +335,7 @@ URL: https://wahapedia.ru/wh40k11ed/factions/space-marines/Intercessor-Squad
 ### Deathwatch Terminator Squad (Exterminadores de la Deathwatch) · 190 (5) / 400 (10) pts
 Extras: cañón de plasma, Cyclone o escudo tormenta 10 cada uno; puño sierra 5. En Ultramarines, solo como aliados con Deathwatch Support.
 **Perfil:** M 5" · R 6 · Sv 2+ · H 3 · OC 1 · **Invulnerable 4+** · Deep Strike. INFANTRY, TERMINATOR, KILL TEAM.
-**Cañón de plasma:** 36", A3, Blast 1. Estándar FP -2, D2; sobrecargado FP -3, D3, Hazardous. ⚠️ La F no coincide: Wahapedia da 7/8 y Furriel (BSData) 9/10. **Mira la app.**
+**Cañón de plasma:** 36", A3, Blast 1. Estándar F9, FP -2, D2; sobrecargado F10, FP -3, D3, Hazardous (Furriel). Wahapedia pone F7/8.
 - **Terminatus Assault:** repite las cargas. Tras cargar, cada enemigo trabado hace battle-shock, con -1 si no es IMPERIUM ni CHAOS.
 - **Teleport Homer:** ficha que pones al empezar la batalla. Rapid Ingress cuesta 1 PM menos si entran a 3" de ella y a más de 8" del enemigo.
 
